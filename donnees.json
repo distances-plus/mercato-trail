@@ -1,0 +1,5550 @@
+{
+ "maj": "2026-12-22",
+ "classement_fige": {
+  "date_index": "2026-12-16",
+  "source": "Enduraw, classement international des teams trail T4 2026",
+  "mention": "Classement figé aux index relevés le 16/12/2026 avec les effectifs 2026. Les départs et arrivées 2027 ne modifient pas ce classement.",
+  "teams": [
+   {
+    "team": "Salomon",
+    "rang_itra": 1,
+    "note_itra": 945.75,
+    "note_itra_arrondie": 946,
+    "rang_utmb": 1,
+    "note_utmb": 949.88,
+    "note_utmb_arrondie": 950,
+    "effectif": 33,
+    "femmes": 13,
+    "hommes": 20,
+    "athletes": [
+     {
+      "nom": "Courtney Dauwalter",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "971",
+      "itra": "949"
+     },
+     {
+      "nom": "Tove Alexandersson",
+      "sexe": "F",
+      "pays": "Suède",
+      "utmb": "970",
+      "itra": "967"
+     },
+     {
+      "nom": "Remi Bonnet",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "951",
+      "itra": "965"
+     },
+     {
+      "nom": "Louison Coiffet",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "947",
+      "itra": "941"
+     },
+     {
+      "nom": "Nashon Kiplimo",
+      "sexe": "H",
+      "pays": "Kenya",
+      "utmb": "938",
+      "itra": "935"
+     },
+     {
+      "nom": "Timothy Kibett",
+      "sexe": "H",
+      "pays": "Kenya",
+      "utmb": "936",
+      "itra": "923"
+     },
+     {
+      "nom": "Naomi Lang",
+      "sexe": "F",
+      "pays": "Royaume-Uni",
+      "utmb": "935",
+      "itra": "924"
+     },
+     {
+      "nom": "Marianne Hogan",
+      "sexe": "F",
+      "pays": "Canada",
+      "utmb": "935",
+      "itra": "933"
+     },
+     {
+      "nom": "Caroline Kimutai",
+      "sexe": "F",
+      "pays": "Kenya",
+      "utmb": "929",
+      "itra": "922"
+     },
+     {
+      "nom": "Joey Hadorn",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "928",
+      "itra": "915"
+     },
+     {
+      "nom": "Lucy Bartholomew",
+      "sexe": "F",
+      "pays": "Australie",
+      "utmb": "927",
+      "itra": "927"
+     },
+     {
+      "nom": "Jan Torrella Oller",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "925",
+      "itra": "913"
+     },
+     {
+      "nom": "Andreu Blanes-Reig",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "920",
+      "itra": "904"
+     },
+     {
+      "nom": "Malen Osa Ansa",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "919",
+      "itra": "920"
+     },
+     {
+      "nom": "Ezekiel Rutto",
+      "sexe": "H",
+      "pays": "Kenya",
+      "utmb": "918",
+      "itra": "916"
+     },
+     {
+      "nom": "Camille Bruyas",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "914",
+      "itra": "907"
+     },
+     {
+      "nom": "Simon Paccard",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "914",
+      "itra": "911"
+     },
+     {
+      "nom": "Martina Valmassoi",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "913",
+      "itra": "925"
+     },
+     {
+      "nom": "Bart Przedwojewski",
+      "sexe": "H",
+      "pays": "Pologne",
+      "utmb": "907",
+      "itra": "915"
+     },
+     {
+      "nom": "Sophia Laukli",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "903",
+      "itra": "898"
+     },
+     {
+      "nom": "Samwel Kiprotich",
+      "sexe": "H",
+      "pays": "Kenya",
+      "utmb": "902",
+      "itra": "924"
+     },
+     {
+      "nom": "Mael Henric",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "892",
+      "itra": "875"
+     },
+     {
+      "nom": "Aurore Dacier De Biasi",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "890",
+      "itra": "884"
+     },
+     {
+      "nom": "Fabian Venero Jimenez",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "883",
+      "itra": "895"
+     },
+     {
+      "nom": "Grayson Murphy",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "881",
+      "itra": "886"
+     },
+     {
+      "nom": "Ryunosuke Omi",
+      "sexe": "H",
+      "pays": "Japon",
+      "utmb": "880",
+      "itra": "883"
+     },
+     {
+      "nom": "Dan Green",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "876",
+      "itra": "842"
+     },
+     {
+      "nom": "Jonas Soldini",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "873",
+      "itra": "870"
+     },
+     {
+      "nom": "François D’haene",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "858",
+      "itra": "876"
+     },
+     {
+      "nom": "Thibaut Baronian",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "858",
+      "itra": "866"
+     },
+     {
+      "nom": "Eliot Retulli",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "855",
+      "itra": "884"
+     },
+     {
+      "nom": "Ryan Sandes",
+      "sexe": "H",
+      "pays": "Afrique du Sud",
+      "utmb": "801",
+      "itra": "789"
+     },
+     {
+      "nom": "Anaelle Bondoux",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": null,
+      "itra": "898"
+     }
+    ]
+   },
+   {
+    "team": "Hoka",
+    "rang_itra": 2,
+    "note_itra": 942.12,
+    "note_itra_arrondie": 942,
+    "rang_utmb": 2,
+    "note_utmb": 945.38,
+    "note_utmb_arrondie": 945,
+    "effectif": 32,
+    "femmes": 16,
+    "hommes": 16,
+    "athletes": [
+     {
+      "nom": "Anne Flower",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "962",
+      "itra": "941"
+     },
+     {
+      "nom": "Jim Walmsley",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "959",
+      "itra": "953"
+     },
+     {
+      "nom": "Francesco Puppi",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "952",
+      "itra": "948"
+     },
+     {
+      "nom": "Judith Wyder",
+      "sexe": "F",
+      "pays": "Suisse",
+      "utmb": "942",
+      "itra": "939"
+     },
+     {
+      "nom": "Vincent Bouillard",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "939",
+      "itra": "933"
+     },
+     {
+      "nom": "Guangfu Meng",
+      "sexe": "H",
+      "pays": "Chine",
+      "utmb": "937",
+      "itra": "932"
+     },
+     {
+      "nom": "Sylvain Cachard",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "936",
+      "itra": "930"
+     },
+     {
+      "nom": "Hayden Hawks",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "935",
+      "itra": "917"
+     },
+     {
+      "nom": "Charlotta Brinks",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "934",
+      "itra": "926"
+     },
+     {
+      "nom": "Hans Troyer",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "931",
+      "itra": "921"
+     },
+     {
+      "nom": "Martyna Mlynarczyk",
+      "sexe": "F",
+      "pays": "Pologne",
+      "utmb": "930",
+      "itra": "920"
+     },
+     {
+      "nom": "Adam Peterman",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "930",
+      "itra": "920"
+     },
+     {
+      "nom": "Sylvia Nordskar",
+      "sexe": "F",
+      "pays": "Norvège",
+      "utmb": "930",
+      "itra": "924"
+     },
+     {
+      "nom": "Dominik Rolli",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "929",
+      "itra": "906"
+     },
+     {
+      "nom": "Scout Adkin",
+      "sexe": "F",
+      "pays": "Royaume-Uni",
+      "utmb": "928",
+      "itra": "912"
+     },
+     {
+      "nom": "Eszter Csillag",
+      "sexe": "F",
+      "pays": "Hongrie",
+      "utmb": "926",
+      "itra": "928"
+     },
+     {
+      "nom": "Ji Duo",
+      "sexe": "H",
+      "pays": "Chine",
+      "utmb": "926",
+      "itra": "912"
+     },
+     {
+      "nom": "Ludovic Pommeret",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "925",
+      "itra": "923"
+     },
+     {
+      "nom": "Rod Farvard",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "915",
+      "itra": "904"
+     },
+     {
+      "nom": "Gemma Hillier-Moses",
+      "sexe": "F",
+      "pays": "Royaume-Uni",
+      "utmb": "911",
+      "itra": "902"
+     },
+     {
+      "nom": "Heather Jackson",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "911",
+      "itra": "893"
+     },
+     {
+      "nom": "Katharina Hartmuth",
+      "sexe": "F",
+      "pays": "Allemagne",
+      "utmb": "910",
+      "itra": "907"
+     },
+     {
+      "nom": "Allison Baca",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "904",
+      "itra": "912"
+     },
+     {
+      "nom": "Thibaut Garrivier",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "904",
+      "itra": "904"
+     },
+     {
+      "nom": "Kristian Jones",
+      "sexe": "H",
+      "pays": "Royaume-Uni",
+      "utmb": "903",
+      "itra": "904"
+     },
+     {
+      "nom": "Helen Mino Faukner",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "895",
+      "itra": "887"
+     },
+     {
+      "nom": "Audrey Tanguy",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "892",
+      "itra": "909"
+     },
+     {
+      "nom": "Manon Bohard Cailler",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "865",
+      "itra": "875"
+     },
+     {
+      "nom": "Jessica Brazeau",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "859",
+      "itra": "880"
+     },
+     {
+      "nom": "Kimino Miyazaki",
+      "sexe": "F",
+      "pays": "Japon",
+      "utmb": "842",
+      "itra": "855"
+     },
+     {
+      "nom": "Yuichi Miura",
+      "sexe": "H",
+      "pays": "Japon",
+      "utmb": "832",
+      "itra": "844"
+     },
+     {
+      "nom": "Duncan Perrillat",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "759",
+      "itra": "793"
+     }
+    ]
+   },
+   {
+    "team": "Asics",
+    "rang_itra": 3,
+    "note_itra": 937.0,
+    "note_itra_arrondie": 937,
+    "rang_utmb": 4,
+    "note_utmb": 938.62,
+    "note_utmb_arrondie": 939,
+    "effectif": 24,
+    "femmes": 10,
+    "hommes": 14,
+    "athletes": [
+     {
+      "nom": "Ben Dhiman",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "965",
+      "itra": "964"
+     },
+     {
+      "nom": "Tom Evans",
+      "sexe": "H",
+      "pays": "Royaume-Uni",
+      "utmb": "952",
+      "itra": "932"
+     },
+     {
+      "nom": "Benjamin Roubiol",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "939",
+      "itra": "933"
+     },
+     {
+      "nom": "Maude Mathys",
+      "sexe": "F",
+      "pays": "Suisse",
+      "utmb": "938",
+      "itra": "945"
+     },
+     {
+      "nom": "Sara Alonso",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "933",
+      "itra": "926"
+     },
+     {
+      "nom": "Andrzej Witek",
+      "sexe": "H",
+      "pays": "Pologne",
+      "utmb": "930",
+      "itra": "943"
+     },
+     {
+      "nom": "Ida Amelie Robsahm",
+      "sexe": "F",
+      "pays": "Norvège",
+      "utmb": "928",
+      "itra": "927",
+      "note": "décédée en septembre 2026"
+     },
+     {
+      "nom": "Lukas Ehrle",
+      "sexe": "H",
+      "pays": "Allemagne",
+      "utmb": "928",
+      "itra": "912"
+     },
+     {
+      "nom": "Laura Hottenrott",
+      "sexe": "F",
+      "pays": "Allemagne",
+      "utmb": "927",
+      "itra": "907"
+     },
+     {
+      "nom": "Miguel Benitez",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "927",
+      "itra": "905"
+     },
+     {
+      "nom": "Anna-Stiina Erkkila",
+      "sexe": "F",
+      "pays": "Finlande",
+      "utmb": "916",
+      "itra": "914"
+     },
+     {
+      "nom": "Antonio Martinez Perez",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "916",
+      "itra": "912"
+     },
+     {
+      "nom": "Adrien Briffod",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "915",
+      "itra": "898"
+     },
+     {
+      "nom": "Maximilien Drion",
+      "sexe": "H",
+      "pays": "Belgique",
+      "utmb": "913",
+      "itra": "894"
+     },
+     {
+      "nom": "Paul Cornut Chauvinc",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "912",
+      "itra": "910"
+     },
+     {
+      "nom": "Marie Goncalves",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "907",
+      "itra": "907"
+     },
+     {
+      "nom": "Julie Lelong",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "902",
+      "itra": "909"
+     },
+     {
+      "nom": "Andreu Simon Aymerich",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "892",
+      "itra": "892"
+     },
+     {
+      "nom": "Nuria Gil Clapera",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "890",
+      "itra": "924"
+     },
+     {
+      "nom": "Anna Carlsson",
+      "sexe": "F",
+      "pays": "Suède",
+      "utmb": "887",
+      "itra": "891"
+     },
+     {
+      "nom": "Dimas Pereira Obaya",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "885",
+      "itra": "883"
+     },
+     {
+      "nom": "Clement Lalba",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "872",
+      "itra": "887"
+     },
+     {
+      "nom": "Axelle Vicari",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "846",
+      "itra": "837"
+     },
+     {
+      "nom": "Daniel Claassen",
+      "sexe": "H",
+      "pays": "Afrique du Sud",
+      "utmb": "839",
+      "itra": "856"
+     }
+    ]
+   },
+   {
+    "team": "Kailas",
+    "rang_itra": 4,
+    "note_itra": 930.25,
+    "note_itra_arrondie": 930,
+    "rang_utmb": 7,
+    "note_utmb": 928.0,
+    "note_utmb_arrondie": 928,
+    "effectif": 33,
+    "femmes": 10,
+    "hommes": 23,
+    "athletes": [
+     {
+      "nom": "Cristian Minoggio",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "953",
+      "itra": "956"
+     },
+     {
+      "nom": "Miguel Arsénio",
+      "sexe": "H",
+      "pays": "Portugal",
+      "utmb": "941",
+      "itra": "936"
+     },
+     {
+      "nom": "William Boffelli",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "938",
+      "itra": "943"
+     },
+     {
+      "nom": "Sunmaya Budha",
+      "sexe": "F",
+      "pays": "Népal",
+      "utmb": "937",
+      "itra": "935"
+     },
+     {
+      "nom": "Joaquin Lopez",
+      "sexe": "H",
+      "pays": "Équateur",
+      "utmb": "925",
+      "itra": "920"
+     },
+     {
+      "nom": "Canhua Luo",
+      "sexe": "H",
+      "pays": "Chine",
+      "utmb": "920",
+      "itra": "921"
+     },
+     {
+      "nom": "Maria Fuentes",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "913",
+      "itra": "904"
+     },
+     {
+      "nom": "Damien Humbert",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "910",
+      "itra": "905"
+     },
+     {
+      "nom": "Jean-Philippe Tschumi",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "909",
+      "itra": "912"
+     },
+     {
+      "nom": "Camilla Magliano",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "904",
+      "itra": "912"
+     },
+     {
+      "nom": "Arnaud Bonin",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "901",
+      "itra": "891"
+     },
+     {
+      "nom": "Damian Bogdan",
+      "sexe": "H",
+      "pays": "Roumanie",
+      "utmb": "899",
+      "itra": "921"
+     },
+     {
+      "nom": "Jiaju Zhao",
+      "sexe": "H",
+      "pays": "Chine",
+      "utmb": "898",
+      "itra": "927"
+     },
+     {
+      "nom": "Ioana Madalina Amariei",
+      "sexe": "F",
+      "pays": "Roumanie",
+      "utmb": "897",
+      "itra": "914"
+     },
+     {
+      "nom": "Jianjian Yang",
+      "sexe": "H",
+      "pays": "Chine",
+      "utmb": "890",
+      "itra": "927"
+     },
+     {
+      "nom": "Giuditta Turini",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "882",
+      "itra": "887"
+     },
+     {
+      "nom": "Manuel Anguita",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "882",
+      "itra": "876"
+     },
+     {
+      "nom": "Yuri Yoshizumi",
+      "sexe": "F",
+      "pays": "Japon",
+      "utmb": "882",
+      "itra": "907"
+     },
+     {
+      "nom": "Leo Rogaume",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "880",
+      "itra": "877"
+     },
+     {
+      "nom": "Jose Angel Fernandez Jimenez",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "878",
+      "itra": "897"
+     },
+     {
+      "nom": "Francisco Jose Anguita Bayo",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "876",
+      "itra": "903"
+     },
+     {
+      "nom": "Yousheng Guan",
+      "sexe": "H",
+      "pays": "Chine",
+      "utmb": "874",
+      "itra": "929"
+     },
+     {
+      "nom": "Ram Maya Budha",
+      "sexe": "F",
+      "pays": "Népal",
+      "utmb": "871",
+      "itra": "890"
+     },
+     {
+      "nom": "Aritz Egea Caceres",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "869",
+      "itra": "865"
+     },
+     {
+      "nom": "Ying Li",
+      "sexe": "F",
+      "pays": "Chine",
+      "utmb": "867",
+      "itra": "895"
+     },
+     {
+      "nom": "Hu Zhao",
+      "sexe": "H",
+      "pays": "Chine",
+      "utmb": "866",
+      "itra": "902"
+     },
+     {
+      "nom": "Ryan Becker",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "863",
+      "itra": "871"
+     },
+     {
+      "nom": "Max King",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "859",
+      "itra": "836"
+     },
+     {
+      "nom": "Claire Bannwarth",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "857",
+      "itra": "863"
+     },
+     {
+      "nom": "Tom Joly",
+      "sexe": "H",
+      "pays": "Royaume-Uni",
+      "utmb": "844",
+      "itra": "827"
+     },
+     {
+      "nom": "Sange Sherpa",
+      "sexe": "H",
+      "pays": "Népal",
+      "utmb": "810",
+      "itra": "849"
+     },
+     {
+      "nom": "Thi Hau Ha",
+      "sexe": "F",
+      "pays": "Vietnam",
+      "utmb": "796",
+      "itra": "790"
+     },
+     {
+      "nom": "Franco Colle",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "786",
+      "itra": "837"
+     }
+    ]
+   },
+   {
+    "team": "Adidas Terrex",
+    "rang_itra": 5,
+    "note_itra": 930.12,
+    "note_itra_arrondie": 930,
+    "rang_utmb": 6,
+    "note_utmb": 934.12,
+    "note_utmb_arrondie": 934,
+    "effectif": 42,
+    "femmes": 20,
+    "hommes": 22,
+    "athletes": [
+     {
+      "nom": "Yngvild Kaspersen",
+      "sexe": "F",
+      "pays": "Norvège",
+      "utmb": "943",
+      "itra": "935"
+     },
+     {
+      "nom": "Ruth Croft",
+      "sexe": "F",
+      "pays": "Nouvelle-Zélande",
+      "utmb": "943",
+      "itra": "933"
+     },
+     {
+      "nom": "Daniel Jones",
+      "sexe": "H",
+      "pays": "Nouvelle-Zélande",
+      "utmb": "939",
+      "itra": "624"
+     },
+     {
+      "nom": "Petter Engdahl",
+      "sexe": "H",
+      "pays": "Suède",
+      "utmb": "937",
+      "itra": "942"
+     },
+     {
+      "nom": "Caitlin Fielder",
+      "sexe": "F",
+      "pays": "Nouvelle-Zélande",
+      "utmb": "937",
+      "itra": "933"
+     },
+     {
+      "nom": "Toni McCann",
+      "sexe": "F",
+      "pays": "Afrique du Sud",
+      "utmb": "935",
+      "itra": "930"
+     },
+     {
+      "nom": "Abigail Hall",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "934",
+      "itra": "922"
+     },
+     {
+      "nom": "Eli Hemming",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "929",
+      "itra": "908"
+     },
+     {
+      "nom": "Tabor Scholl-Hemming",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "916",
+      "itra": "882"
+     },
+     {
+      "nom": "Emily Hawgood",
+      "sexe": "F",
+      "pays": "Zimbabwe",
+      "utmb": "915",
+      "itra": "910"
+     },
+     {
+      "nom": "Hannah Allgood",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "914",
+      "itra": "894"
+     },
+     {
+      "nom": "Lin Chen",
+      "sexe": "F",
+      "pays": "Chine",
+      "utmb": "912",
+      "itra": "909"
+     },
+     {
+      "nom": "Fiona Pascall",
+      "sexe": "F",
+      "pays": "Royaume-Uni",
+      "utmb": "911",
+      "itra": "911"
+     },
+     {
+      "nom": "Robbie Simpson",
+      "sexe": "H",
+      "pays": "Royaume-Uni",
+      "utmb": "909",
+      "itra": "891"
+     },
+     {
+      "nom": "Dmitrii Mityaev",
+      "sexe": "H",
+      "pays": "Russie",
+      "utmb": "907",
+      "itra": "915"
+     },
+     {
+      "nom": "Dawid Malina",
+      "sexe": "H",
+      "pays": "Pologne",
+      "utmb": "905",
+      "itra": "917"
+     },
+     {
+      "nom": "Jeshurun Small",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "904",
+      "itra": "892"
+     },
+     {
+      "nom": "Ekaterina Mityaeva",
+      "sexe": "F",
+      "pays": "Russie",
+      "utmb": "903",
+      "itra": "907"
+     },
+     {
+      "nom": "Daniella Moreno",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "903",
+      "itra": "902"
+     },
+     {
+      "nom": "Martin Anthamatten",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "901",
+      "itra": "907"
+     },
+     {
+      "nom": "Hugo Deck",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "897",
+      "itra": "916"
+     },
+     {
+      "nom": "Bianca Tarboton",
+      "sexe": "F",
+      "pays": "Afrique du Sud",
+      "utmb": "892",
+      "itra": "893"
+     },
+     {
+      "nom": "Kim Schreiber",
+      "sexe": "F",
+      "pays": "Allemagne",
+      "utmb": "891",
+      "itra": "901"
+     },
+     {
+      "nom": "Tao Luo",
+      "sexe": "H",
+      "pays": "Chine",
+      "utmb": "886",
+      "itra": "922"
+     },
+     {
+      "nom": "Stephen Kersh",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "884",
+      "itra": "869"
+     },
+     {
+      "nom": "Pablo Villa",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "874",
+      "itra": "884"
+     },
+     {
+      "nom": "Louise Serban Penhoat",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "873",
+      "itra": "875"
+     },
+     {
+      "nom": "Cody Lind",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "872",
+      "itra": "871"
+     },
+     {
+      "nom": "Eric Lipuma",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "872",
+      "itra": "845"
+     },
+     {
+      "nom": "Daniel Osanz",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "872",
+      "itra": "793"
+     },
+     {
+      "nom": "Sheila Avilés Castano",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "868",
+      "itra": "872"
+     },
+     {
+      "nom": "Remigio Huaman Quispe",
+      "sexe": "H",
+      "pays": "Pérou",
+      "utmb": "867",
+      "itra": "867"
+     },
+     {
+      "nom": "Cole Campbell",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "865",
+      "itra": "868"
+     },
+     {
+      "nom": "Anais Guillot",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "863",
+      "itra": "877"
+     },
+     {
+      "nom": "Holly Page",
+      "sexe": "F",
+      "pays": "Royaume-Uni",
+      "utmb": "862",
+      "itra": "875"
+     },
+     {
+      "nom": "Janosch Kowalczyk",
+      "sexe": "H",
+      "pays": "Allemagne",
+      "utmb": "861",
+      "itra": "867"
+     },
+     {
+      "nom": "Sven Koch",
+      "sexe": "H",
+      "pays": "Allemagne",
+      "utmb": "856",
+      "itra": "877"
+     },
+     {
+      "nom": "Marcel Höche",
+      "sexe": "H",
+      "pays": "Allemagne",
+      "utmb": "852",
+      "itra": "864"
+     },
+     {
+      "nom": "Konstantinos Paradeisopoulos",
+      "sexe": "H",
+      "pays": "Grèce",
+      "utmb": "846",
+      "itra": null
+     },
+     {
+      "nom": "Taylor Nowlin",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "843",
+      "itra": "833"
+     },
+     {
+      "nom": "Kane Reilly",
+      "sexe": "H",
+      "pays": "Afrique du Sud",
+      "utmb": "813",
+      "itra": "827"
+     },
+     {
+      "nom": "Déborah Marti",
+      "sexe": "F",
+      "pays": "Suisse",
+      "utmb": "810",
+      "itra": "832"
+     }
+    ]
+   },
+   {
+    "team": "ACG Nike",
+    "rang_itra": 6,
+    "note_itra": 928.12,
+    "note_itra_arrondie": 928,
+    "rang_utmb": 3,
+    "note_utmb": 940.0,
+    "note_utmb_arrondie": 940,
+    "effectif": 30,
+    "femmes": 17,
+    "hommes": 13,
+    "athletes": [
+     {
+      "nom": "Jennifer Lichter",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "964",
+      "itra": "953"
+     },
+     {
+      "nom": "Miao Yao",
+      "sexe": "F",
+      "pays": "Chine",
+      "utmb": "951",
+      "itra": "947"
+     },
+     {
+      "nom": "Caleb Olson",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "950",
+      "itra": "948"
+     },
+     {
+      "nom": "Riley Brady",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "947",
+      "itra": "938"
+     },
+     {
+      "nom": "Lauren Gregory",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "936",
+      "itra": "925"
+     },
+     {
+      "nom": "Christian Allen",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "933",
+      "itra": "916"
+     },
+     {
+      "nom": "Cesare Maestri",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "923",
+      "itra": "897"
+     },
+     {
+      "nom": "Nienke Brinkman",
+      "sexe": "F",
+      "pays": "Pays-Bas",
+      "utmb": "919",
+      "itra": "893"
+     },
+     {
+      "nom": "Shea Aquilano",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "919",
+      "itra": "908"
+     },
+     {
+      "nom": "Drew Holmen",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "918",
+      "itra": "903"
+     },
+     {
+      "nom": "Rachel Drake",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "917",
+      "itra": "910"
+     },
+     {
+      "nom": "Anthony Costales",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "911",
+      "itra": "883"
+     },
+     {
+      "nom": "Marie Nivet",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "907",
+      "itra": "907"
+     },
+     {
+      "nom": "Erin Clark",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "903",
+      "itra": "880"
+     },
+     {
+      "nom": "Tyler Green",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "892",
+      "itra": "885"
+     },
+     {
+      "nom": "Bailey Kowalczyk",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "889",
+      "itra": "885"
+     },
+     {
+      "nom": "Baptiste Coatantiec",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "886",
+      "itra": "883"
+     },
+     {
+      "nom": "Addie Bracy",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "886",
+      "itra": "831"
+     },
+     {
+      "nom": "Daniela Oemus",
+      "sexe": "F",
+      "pays": "Allemagne",
+      "utmb": "883",
+      "itra": "884"
+     },
+     {
+      "nom": "Takako Takamura",
+      "sexe": "F",
+      "pays": "Japon",
+      "utmb": "878",
+      "itra": "889"
+     },
+     {
+      "nom": "Liam Meirow",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "875",
+      "itra": "860"
+     },
+     {
+      "nom": "Ross Gollan",
+      "sexe": "H",
+      "pays": "Royaume-Uni",
+      "utmb": "862",
+      "itra": "803"
+     },
+     {
+      "nom": "Gabriela Lasalle",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "858",
+      "itra": "812"
+     },
+     {
+      "nom": "Rebecca Kohne",
+      "sexe": "F",
+      "pays": "Afrique du Sud",
+      "utmb": "857",
+      "itra": "871"
+     },
+     {
+      "nom": "Ti Ren",
+      "sexe": "F",
+      "pays": "Chine",
+      "utmb": "857",
+      "itra": "887"
+     },
+     {
+      "nom": "Hiroki Kai",
+      "sexe": "H",
+      "pays": "Japon",
+      "utmb": "851",
+      "itra": "855"
+     },
+     {
+      "nom": "Guangxiong Han",
+      "sexe": "H",
+      "pays": "Chine",
+      "utmb": "817",
+      "itra": "868"
+     },
+     {
+      "nom": "Hyunjin Noh",
+      "sexe": "F",
+      "pays": "Corée du Sud",
+      "utmb": "816",
+      "itra": "833"
+     },
+     {
+      "nom": "Minchul Ko",
+      "sexe": "H",
+      "pays": "Corée du Sud",
+      "utmb": "801",
+      "itra": "816"
+     },
+     {
+      "nom": "Adam Merry",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "778",
+      "itra": "780"
+     }
+    ]
+   },
+   {
+    "team": "On",
+    "rang_itra": 7,
+    "note_itra": 925.62,
+    "note_itra_arrondie": 926,
+    "rang_utmb": 5,
+    "note_utmb": 937.25,
+    "note_utmb_arrondie": 937,
+    "effectif": 24,
+    "femmes": 8,
+    "hommes": 16,
+    "athletes": [
+     {
+      "nom": "Philemon Kiriago",
+      "sexe": "H",
+      "pays": "Kenya",
+      "utmb": "982",
+      "itra": "948"
+     },
+     {
+      "nom": "Patrick Kipngeno",
+      "sexe": "H",
+      "pays": "Kenya",
+      "utmb": "976",
+      "itra": "946"
+     },
+     {
+      "nom": "Katie Schide",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "974",
+      "itra": "953"
+     },
+     {
+      "nom": "Baptiste Chassagne",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "940",
+      "itra": "937"
+     },
+     {
+      "nom": "Jeff Mogavero",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "925",
+      "itra": "911"
+     },
+     {
+      "nom": "Philaries-Jeruto Kisang",
+      "sexe": "F",
+      "pays": "Kenya",
+      "utmb": "918",
+      "itra": "894"
+     },
+     {
+      "nom": "Antoine Charvolin",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "917",
+      "itra": "921"
+     },
+     {
+      "nom": "Marion Delespierre",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "892",
+      "itra": "896"
+     },
+     {
+      "nom": "Claudia Tremps",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "889",
+      "itra": "887"
+     },
+     {
+      "nom": "Alyssa Clark",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "889",
+      "itra": "894"
+     },
+     {
+      "nom": "David Norris",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "889",
+      "itra": "883"
+     },
+     {
+      "nom": "Germain Grangier",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "875",
+      "itra": "864"
+     },
+     {
+      "nom": "Arthur Joyeux-Bouillon",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "868",
+      "itra": "868"
+     },
+     {
+      "nom": "Adrian Macdonald",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "858",
+      "itra": "861"
+     },
+     {
+      "nom": "Jeff Colt",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "857",
+      "itra": "849"
+     },
+     {
+      "nom": "Simon Gosselin",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "854",
+      "itra": "847"
+     },
+     {
+      "nom": "Genevieve Harrison",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "843",
+      "itra": "848"
+     },
+     {
+      "nom": "Paul Mathou",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "829",
+      "itra": "845"
+     },
+     {
+      "nom": "Simon Schappi",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "810",
+      "itra": "805"
+     },
+     {
+      "nom": "Karel Sabbe",
+      "sexe": "H",
+      "pays": "Belgique",
+      "utmb": "731",
+      "itra": "723"
+     },
+     {
+      "nom": "Xavier Thevenard",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "722",
+      "itra": "764"
+     },
+     {
+      "nom": "Sam Lewis",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "709",
+      "itra": "697"
+     },
+     {
+      "nom": "Yoshihiko Ishikawa",
+      "sexe": "H",
+      "pays": "Japon",
+      "utmb": "701",
+      "itra": "713"
+     },
+     {
+      "nom": "Katarzyna Solinska",
+      "sexe": "F",
+      "pays": "Pologne",
+      "utmb": null,
+      "itra": null
+     }
+    ]
+   },
+   {
+    "team": "Brooks",
+    "rang_itra": 8,
+    "note_itra": 923.38,
+    "note_itra_arrondie": 923,
+    "rang_utmb": 8,
+    "note_utmb": 926.62,
+    "note_utmb_arrondie": 927,
+    "effectif": 48,
+    "femmes": 19,
+    "hommes": 29,
+    "athletes": [
+     {
+      "nom": "Daniel Pattis",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "944",
+      "itra": "944"
+     },
+     {
+      "nom": "Chris Myers",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "937",
+      "itra": "923"
+     },
+     {
+      "nom": "Roberto Delorenzi",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "933",
+      "itra": "921"
+     },
+     {
+      "nom": "Taylor Stack",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "926",
+      "itra": null
+     },
+     {
+      "nom": "Rosa Lara Feliu",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "926",
+      "itra": "919"
+     },
+     {
+      "nom": "Anna Gibson",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "921",
+      "itra": "914"
+     },
+     {
+      "nom": "Will Murray",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "917",
+      "itra": "901"
+     },
+     {
+      "nom": "Elisa Morin",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "911",
+      "itra": "914"
+     },
+     {
+      "nom": "Luke Grenfell-Shaw",
+      "sexe": "H",
+      "pays": "Royaume-Uni",
+      "utmb": "911",
+      "itra": "907"
+     },
+     {
+      "nom": "Alex Garcia Carrillo",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "908",
+      "itra": "901"
+     },
+     {
+      "nom": "Vivien Bonzi",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "907",
+      "itra": "896"
+     },
+     {
+      "nom": "Pierre Galbourdin",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "907",
+      "itra": "894"
+     },
+     {
+      "nom": "Joseph McConaughy",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "905",
+      "itra": "862"
+     },
+     {
+      "nom": "Anthony Felber",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "904",
+      "itra": "906"
+     },
+     {
+      "nom": "Gianluca Ghiano",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "903",
+      "itra": "923"
+     },
+     {
+      "nom": "Theo Detienne",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "903",
+      "itra": "901"
+     },
+     {
+      "nom": "Julia Font Gomez",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "899",
+      "itra": "910"
+     },
+     {
+      "nom": "Anna Louden",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "899",
+      "itra": "883"
+     },
+     {
+      "nom": "Alice Gaggi",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "898",
+      "itra": "890"
+     },
+     {
+      "nom": "Miquel Corbera Rubio",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "896",
+      "itra": "901"
+     },
+     {
+      "nom": "Guillaume Tiphène",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "894",
+      "itra": "891"
+     },
+     {
+      "nom": "Mathieu Delpeuch",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "893",
+      "itra": "887"
+     },
+     {
+      "nom": "Agathe Bes",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "893",
+      "itra": "915"
+     },
+     {
+      "nom": "Gian Marchet Schicktanz",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "892",
+      "itra": "907"
+     },
+     {
+      "nom": "Courtney Coppinger",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "889",
+      "itra": "877"
+     },
+     {
+      "nom": "Remi Leroux",
+      "sexe": "H",
+      "pays": "Canada",
+      "utmb": "889",
+      "itra": "875"
+     },
+     {
+      "nom": "Rea Iseli",
+      "sexe": "F",
+      "pays": "Suisse",
+      "utmb": "887",
+      "itra": "889"
+     },
+     {
+      "nom": "Andreas Rieder",
+      "sexe": "H",
+      "pays": "Autriche",
+      "utmb": "884",
+      "itra": "877"
+     },
+     {
+      "nom": "Blake Slattengren",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "880",
+      "itra": "854"
+     },
+     {
+      "nom": "Theo Bourgeois",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "878",
+      "itra": "891"
+     },
+     {
+      "nom": "Meikael Beaudoin Rousseau",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "876",
+      "itra": "850"
+     },
+     {
+      "nom": "Daniel Curts",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "875",
+      "itra": "844"
+     },
+     {
+      "nom": "Gontzal Murgoitio Esparza",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "872",
+      "itra": "852"
+     },
+     {
+      "nom": "Mireia Pons",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "870",
+      "itra": "876"
+     },
+     {
+      "nom": "Cecilia Basso",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "869",
+      "itra": "877"
+     },
+     {
+      "nom": "Ricardo Cherta",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "864",
+      "itra": "863"
+     },
+     {
+      "nom": "Sydney Petersen",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "859",
+      "itra": "870"
+     },
+     {
+      "nom": "Laura Hampel",
+      "sexe": "F",
+      "pays": "Allemagne",
+      "utmb": "857",
+      "itra": "867"
+     },
+     {
+      "nom": "Jules Barriod",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "853",
+      "itra": "862"
+     },
+     {
+      "nom": "Matthieu Simon",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "851",
+      "itra": "861"
+     },
+     {
+      "nom": "Kristina Randrup",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "851",
+      "itra": "838"
+     },
+     {
+      "nom": "Sebastien Poesy",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "851",
+      "itra": "850"
+     },
+     {
+      "nom": "Kimber Mattox",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "846",
+      "itra": "843"
+     },
+     {
+      "nom": "Alexander Hutter",
+      "sexe": "H",
+      "pays": "Autriche",
+      "utmb": "836",
+      "itra": "850"
+     },
+     {
+      "nom": "Barrett Gray",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "835",
+      "itra": "784"
+     },
+     {
+      "nom": "Hillary Allen",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "814",
+      "itra": "846"
+     },
+     {
+      "nom": "Heidi Frehlich",
+      "sexe": "F",
+      "pays": "Canada",
+      "utmb": "742",
+      "itra": "728"
+     },
+     {
+      "nom": "Bryan Bhark",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": null,
+      "itra": "657"
+     }
+    ]
+   },
+   {
+    "team": "Kiprun",
+    "rang_itra": 9,
+    "note_itra": 912.25,
+    "note_itra_arrondie": 912,
+    "rang_utmb": 9,
+    "note_utmb": 911.88,
+    "note_utmb_arrondie": 912,
+    "effectif": 15,
+    "femmes": 9,
+    "hommes": 6,
+    "athletes": [
+     {
+      "nom": "Blandine L’hirondel",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "939",
+      "itra": "935"
+     },
+     {
+      "nom": "Thomas Cardin",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "934",
+      "itra": "932"
+     },
+     {
+      "nom": "Clémentine Geoffray",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "921",
+      "itra": "922"
+     },
+     {
+      "nom": "Sarah Vieuille",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "910",
+      "itra": "909"
+     },
+     {
+      "nom": "Adeline Martin",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "907",
+      "itra": "910"
+     },
+     {
+      "nom": "Vincent Esmiol",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "906",
+      "itra": "902"
+     },
+     {
+      "nom": "Mathieu Blanchard",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "902",
+      "itra": "905"
+     },
+     {
+      "nom": "Cécile Jarousseau",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "890",
+      "itra": "900"
+     },
+     {
+      "nom": "Loic Rolland",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "890",
+      "itra": "897"
+     },
+     {
+      "nom": "Pierre Livache",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "884",
+      "itra": "889"
+     },
+     {
+      "nom": "Margot Dajoux",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "854",
+      "itra": "875"
+     },
+     {
+      "nom": "Céline Finas",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "847",
+      "itra": "857"
+     },
+     {
+      "nom": "Marie Dohin",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "837",
+      "itra": "855"
+     },
+     {
+      "nom": "Gwendal Moysan",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "837",
+      "itra": "839"
+     },
+     {
+      "nom": "Mélanie Finas",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "808",
+      "itra": "849"
+     }
+    ]
+   },
+   {
+    "team": "The North Face",
+    "rang_itra": 10,
+    "note_itra": 909.88,
+    "note_itra_arrondie": 910,
+    "rang_utmb": 10,
+    "note_utmb": 906.25,
+    "note_utmb_arrondie": 906,
+    "effectif": 27,
+    "femmes": 15,
+    "hommes": 12,
+    "athletes": [
+     {
+      "nom": "Jonathan Albon",
+      "sexe": "H",
+      "pays": "Royaume-Uni",
+      "utmb": "934",
+      "itra": "929"
+     },
+     {
+      "nom": "Seth Ruhling",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "919",
+      "itra": "902"
+     },
+     {
+      "nom": "Josh Wade",
+      "sexe": "H",
+      "pays": "Royaume-Uni",
+      "utmb": "918",
+      "itra": "911"
+     },
+     {
+      "nom": "Eleanor Davis",
+      "sexe": "F",
+      "pays": "Royaume-Uni",
+      "utmb": "907",
+      "itra": "886"
+     },
+     {
+      "nom": "Tracen Knopp",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "906",
+      "itra": "891"
+     },
+     {
+      "nom": "Zach Miller",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "904",
+      "itra": "910"
+     },
+     {
+      "nom": "Klaire Rhodes",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "900",
+      "itra": "923"
+     },
+     {
+      "nom": "Henri Aymonod",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "892",
+      "itra": "894"
+     },
+     {
+      "nom": "Lena Laukner",
+      "sexe": "F",
+      "pays": "Allemagne",
+      "utmb": "887",
+      "itra": "893"
+     },
+     {
+      "nom": "Ida-Sophie Hegemann",
+      "sexe": "F",
+      "pays": "Allemagne",
+      "utmb": "879",
+      "itra": "912"
+     },
+     {
+      "nom": "Ruby Lindquist",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "877",
+      "itra": "907"
+     },
+     {
+      "nom": "John Luna Lima",
+      "sexe": "H",
+      "pays": "Brésil",
+      "utmb": "867",
+      "itra": "869"
+     },
+     {
+      "nom": "Anna Fisher",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "864",
+      "itra": "850"
+     },
+     {
+      "nom": "Tara Fraga",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "863",
+      "itra": "887"
+     },
+     {
+      "nom": "Brittany Charboneau",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "857",
+      "itra": "859"
+     },
+     {
+      "nom": "Stephanie Howe",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "849",
+      "itra": "857"
+     },
+     {
+      "nom": "Kaytlyn Gerbin",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "843",
+      "itra": "856"
+     },
+     {
+      "nom": "Sarah Keyes",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "834",
+      "itra": "838"
+     },
+     {
+      "nom": "Pau Capell",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "829",
+      "itra": "838"
+     },
+     {
+      "nom": "Erika Flowers",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "823",
+      "itra": "850"
+     },
+     {
+      "nom": "Anne Champagne",
+      "sexe": "F",
+      "pays": "Canada",
+      "utmb": "814",
+      "itra": "822"
+     },
+     {
+      "nom": "Olivia Amber",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "807",
+      "itra": "834"
+     },
+     {
+      "nom": "Stephanie Case",
+      "sexe": "F",
+      "pays": "Canada",
+      "utmb": "800",
+      "itra": "811"
+     },
+     {
+      "nom": "Paddy O’leary",
+      "sexe": "H",
+      "pays": "Irlande",
+      "utmb": "795",
+      "itra": "775"
+     },
+     {
+      "nom": "Moises Jimenez",
+      "sexe": "H",
+      "pays": "Venezuela",
+      "utmb": "783",
+      "itra": "781"
+     },
+     {
+      "nom": "Rob Krar",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "662",
+      "itra": "699"
+     },
+     {
+      "nom": "Marc-Antoine Forand",
+      "sexe": "H",
+      "pays": "Canada",
+      "utmb": "648",
+      "itra": "650"
+     }
+    ]
+   },
+   {
+    "team": "La Sportiva",
+    "rang_itra": 11,
+    "note_itra": 905.0,
+    "note_itra_arrondie": 905,
+    "rang_utmb": 12,
+    "note_utmb": 902.0,
+    "note_utmb_arrondie": 902,
+    "effectif": 15,
+    "femmes": 7,
+    "hommes": 8,
+    "athletes": [
+     {
+      "nom": "Nadir Maguet",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "931",
+      "itra": "930"
+     },
+     {
+      "nom": "Andreas Reiterer",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "930",
+      "itra": "932"
+     },
+     {
+      "nom": "Andrea Rostan",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "915",
+      "itra": "904"
+     },
+     {
+      "nom": "Gautier Bonnecarrere",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "910",
+      "itra": "906"
+     },
+     {
+      "nom": "Isacco Costa",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "907",
+      "itra": "908"
+     },
+     {
+      "nom": "Patricia Pineda Cornejo",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "899",
+      "itra": "904"
+     },
+     {
+      "nom": "Lorenzo Rota Martir",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "898",
+      "itra": "895"
+     },
+     {
+      "nom": "Alex Oberbacher",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "893",
+      "itra": "912"
+     },
+     {
+      "nom": "Emma Stuart",
+      "sexe": "F",
+      "pays": "Irlande",
+      "utmb": "891",
+      "itra": "902"
+     },
+     {
+      "nom": "Nancy Jiang",
+      "sexe": "F",
+      "pays": "Nouvelle-Zélande",
+      "utmb": "874",
+      "itra": "859"
+     },
+     {
+      "nom": "Melanie Delasoie",
+      "sexe": "F",
+      "pays": "Suisse",
+      "utmb": "871",
+      "itra": "893"
+     },
+     {
+      "nom": "Sabrina Verjee",
+      "sexe": "F",
+      "pays": "Royaume-Uni",
+      "utmb": "825",
+      "itra": "851"
+     },
+     {
+      "nom": "Katie Wright",
+      "sexe": "F",
+      "pays": "Nouvelle-Zélande",
+      "utmb": "793",
+      "itra": "808"
+     },
+     {
+      "nom": "John Kelly",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "749",
+      "itra": "802"
+     },
+     {
+      "nom": "Sophie Grant",
+      "sexe": "F",
+      "pays": "Nouvelle-Zélande",
+      "utmb": null,
+      "itra": "801"
+     }
+    ]
+   },
+   {
+    "team": "Joma",
+    "rang_itra": 12,
+    "note_itra": 903.62,
+    "note_itra_arrondie": 904,
+    "rang_utmb": 18,
+    "note_utmb": 890.88,
+    "note_utmb_arrondie": 891,
+    "effectif": 12,
+    "femmes": 5,
+    "hommes": 7,
+    "athletes": [
+     {
+      "nom": "Ikram Rharsalla",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "913",
+      "itra": "934"
+     },
+     {
+      "nom": "Leonard Mitrica",
+      "sexe": "H",
+      "pays": "Roumanie",
+      "utmb": "905",
+      "itra": "899"
+     },
+     {
+      "nom": "Julen Calvo Vigara",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "900",
+      "itra": "912"
+     },
+     {
+      "nom": "Ines Astrain",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "890",
+      "itra": "900"
+     },
+     {
+      "nom": "Gemma Arenas",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "887",
+      "itra": "895"
+     },
+     {
+      "nom": "Miguel Heras",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "884",
+      "itra": "887"
+     },
+     {
+      "nom": "Claudio Díaz Castan",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "879",
+      "itra": "893"
+     },
+     {
+      "nom": "Klaudia Petters",
+      "sexe": "F",
+      "pays": "Pologne",
+      "utmb": "873",
+      "itra": "896"
+     },
+     {
+      "nom": "Caterina Stenta",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "873",
+      "itra": "895"
+     },
+     {
+      "nom": "Pablo Bautista Rovira",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "871",
+      "itra": "872"
+     },
+     {
+      "nom": "Tiago Vieira",
+      "sexe": "H",
+      "pays": "Portugal",
+      "utmb": "871",
+      "itra": "890"
+     },
+     {
+      "nom": "Mario Mirabel Alviz",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "836",
+      "itra": "840"
+     }
+    ]
+   },
+   {
+    "team": "Dynafit",
+    "rang_itra": 13,
+    "note_itra": 901.62,
+    "note_itra_arrondie": 902,
+    "rang_utmb": 16,
+    "note_utmb": 894.38,
+    "note_utmb_arrondie": 894,
+    "effectif": 21,
+    "femmes": 8,
+    "hommes": 13,
+    "athletes": [
+     {
+      "nom": "Hannes Namberger",
+      "sexe": "H",
+      "pays": "Allemagne",
+      "utmb": "944",
+      "itra": "936"
+     },
+     {
+      "nom": "Rosanna Buchauer",
+      "sexe": "F",
+      "pays": "Allemagne",
+      "utmb": "930",
+      "itra": "925"
+     },
+     {
+      "nom": "Tobias Geiser",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "913",
+      "itra": "913"
+     },
+     {
+      "nom": "Cameron Smith",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "889",
+      "itra": "891"
+     },
+     {
+      "nom": "Mirjam Niederberger",
+      "sexe": "F",
+      "pays": "Suisse",
+      "utmb": "880",
+      "itra": "887"
+     },
+     {
+      "nom": "Morten Antonsen",
+      "sexe": "H",
+      "pays": "Norvège",
+      "utmb": "878",
+      "itra": "874"
+     },
+     {
+      "nom": "Miria Meinheit",
+      "sexe": "F",
+      "pays": "Allemagne",
+      "utmb": "869",
+      "itra": "883"
+     },
+     {
+      "nom": "Andrea Prandi",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "863",
+      "itra": "891"
+     },
+     {
+      "nom": "Stefan Ungericht",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "853",
+      "itra": "865"
+     },
+     {
+      "nom": "Luka Kovacic",
+      "sexe": "H",
+      "pays": "Slovénie",
+      "utmb": "841",
+      "itra": "862"
+     },
+     {
+      "nom": "Anna Ongaro",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "834",
+      "itra": "879"
+     },
+     {
+      "nom": "Gedeon Pochat",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "832",
+      "itra": "856"
+     },
+     {
+      "nom": "Johannes Dörr",
+      "sexe": "H",
+      "pays": "Allemagne",
+      "utmb": "828",
+      "itra": "826"
+     },
+     {
+      "nom": "Lukas Mangger",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "824",
+      "itra": "879"
+     },
+     {
+      "nom": "Elise Antonsen",
+      "sexe": "F",
+      "pays": "Norvège",
+      "utmb": "821",
+      "itra": "842"
+     },
+     {
+      "nom": "Clara Carste",
+      "sexe": "F",
+      "pays": "Allemagne",
+      "utmb": "810",
+      "itra": "823"
+     },
+     {
+      "nom": "Cristian Ibanez Valero",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "806",
+      "itra": "804"
+     },
+     {
+      "nom": "Nora Schief",
+      "sexe": "F",
+      "pays": "Allemagne",
+      "utmb": "804",
+      "itra": "816"
+     },
+     {
+      "nom": "Michael Brunner",
+      "sexe": "H",
+      "pays": "Autriche",
+      "utmb": "774",
+      "itra": "791"
+     },
+     {
+      "nom": "Kirsten Hindhammer Amundsgard",
+      "sexe": "F",
+      "pays": "Norvège",
+      "utmb": "750",
+      "itra": "743"
+     },
+     {
+      "nom": "Sebastian Krogvig",
+      "sexe": "H",
+      "pays": "Norvège",
+      "utmb": null,
+      "itra": "805"
+     }
+    ]
+   },
+   {
+    "team": "Altra",
+    "rang_itra": 14,
+    "note_itra": 901.12,
+    "note_itra_arrondie": 901,
+    "rang_utmb": 13,
+    "note_utmb": 901.62,
+    "note_utmb_arrondie": 902,
+    "effectif": 30,
+    "femmes": 15,
+    "hommes": 15,
+    "athletes": [
+     {
+      "nom": "Tara Dower",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "949",
+      "itra": "940"
+     },
+     {
+      "nom": "Paulina Krawczak",
+      "sexe": "F",
+      "pays": "Pologne",
+      "utmb": "920",
+      "itra": "927"
+     },
+     {
+      "nom": "Robyn Lesh",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "910",
+      "itra": "907"
+     },
+     {
+      "nom": "Careth Arnold",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "906",
+      "itra": "905"
+     },
+     {
+      "nom": "Jade Belzberg",
+      "sexe": "F",
+      "pays": "Canada",
+      "utmb": "901",
+      "itra": "895"
+     },
+     {
+      "nom": "Samuel Ponce",
+      "sexe": "H",
+      "pays": "Andorre",
+      "utmb": "895",
+      "itra": "896"
+     },
+     {
+      "nom": "Lindsay Allison",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "880",
+      "itra": "888"
+     },
+     {
+      "nom": "Hugh Chatfield",
+      "sexe": "H",
+      "pays": "Royaume-Uni",
+      "utmb": "879",
+      "itra": "865"
+     },
+     {
+      "nom": "Luciano Rota",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "879",
+      "itra": "842"
+     },
+     {
+      "nom": "Martina Cumerlato",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "878",
+      "itra": "886"
+     },
+     {
+      "nom": "Amanda Basham",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "870",
+      "itra": "886"
+     },
+     {
+      "nom": "Aubin Ferrari",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "868",
+      "itra": "865"
+     },
+     {
+      "nom": "Keith Wigley",
+      "sexe": "H",
+      "pays": "Royaume-Uni",
+      "utmb": "867",
+      "itra": "861"
+     },
+     {
+      "nom": "Holly Wootten",
+      "sexe": "F",
+      "pays": "Royaume-Uni",
+      "utmb": "867",
+      "itra": "868"
+     },
+     {
+      "nom": "Eevi Bengs",
+      "sexe": "F",
+      "pays": "Finlande",
+      "utmb": "863",
+      "itra": "861"
+     },
+     {
+      "nom": "Michele Meridio",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "849",
+      "itra": "881"
+     },
+     {
+      "nom": "Daniel Jung",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "845",
+      "itra": "869"
+     },
+     {
+      "nom": "Justin Grunewald",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "834",
+      "itra": "838"
+     },
+     {
+      "nom": "Audrey Virgilio",
+      "sexe": "F",
+      "pays": "Suisse",
+      "utmb": "832",
+      "itra": "850"
+     },
+     {
+      "nom": "Alban Berson",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "828",
+      "itra": "825"
+     },
+     {
+      "nom": "Kyle Curtin",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "823",
+      "itra": "763"
+     },
+     {
+      "nom": "Billouin Solenne",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "813",
+      "itra": "816"
+     },
+     {
+      "nom": "Ugo Ferrari",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "811",
+      "itra": "808"
+     },
+     {
+      "nom": "Adriana Moser",
+      "sexe": "F",
+      "pays": "Pays-Bas",
+      "utmb": "792",
+      "itra": "816"
+     },
+     {
+      "nom": "Anthea Juin",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "782",
+      "itra": "816"
+     },
+     {
+      "nom": "Nicole Bitter",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "781",
+      "itra": "728"
+     },
+     {
+      "nom": "JP Giblin",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "780",
+      "itra": "727"
+     },
+     {
+      "nom": "Dardo Emmanuel Ocampo",
+      "sexe": "H",
+      "pays": "Argentine",
+      "utmb": "761",
+      "itra": "767"
+     },
+     {
+      "nom": "Neff Calum",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "688",
+      "itra": "802"
+     },
+     {
+      "nom": "Kyle Pietari",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": null,
+      "itra": null
+     }
+    ]
+   },
+   {
+    "team": "New Balance",
+    "rang_itra": 15,
+    "note_itra": 899.62,
+    "note_itra_arrondie": 900,
+    "rang_utmb": 11,
+    "note_utmb": 904.88,
+    "note_utmb_arrondie": 905,
+    "effectif": 21,
+    "femmes": 7,
+    "hommes": 14,
+    "athletes": [
+     {
+      "nom": "Manuel Merillas",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "937",
+      "itra": "933"
+     },
+     {
+      "nom": "Jacob Adkin",
+      "sexe": "H",
+      "pays": "Royaume-Uni",
+      "utmb": "934",
+      "itra": "920"
+     },
+     {
+      "nom": "Davide Magnini",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "920",
+      "itra": "905"
+     },
+     {
+      "nom": "Raoul Raus",
+      "sexe": "H",
+      "pays": "Belgique",
+      "utmb": "909",
+      "itra": "901"
+     },
+     {
+      "nom": "Benjamin Polin",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "905",
+      "itra": "901"
+     },
+     {
+      "nom": "Alberto Vender",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "904",
+      "itra": "889"
+     },
+     {
+      "nom": "Candice Fertin-Baccon",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "900",
+      "itra": null
+     },
+     {
+      "nom": "Mattia Bertoncini",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "895",
+      "itra": "898"
+     },
+     {
+      "nom": "Iu Net Puig",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "884",
+      "itra": "888"
+     },
+     {
+      "nom": "Maelle Beauvir",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "883",
+      "itra": "889"
+     },
+     {
+      "nom": "Davide Cheraz",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "874",
+      "itra": "884"
+     },
+     {
+      "nom": "Elle Twentyman",
+      "sexe": "F",
+      "pays": "Royaume-Uni",
+      "utmb": "873",
+      "itra": "863"
+     },
+     {
+      "nom": "Alice Bausseron",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "872",
+      "itra": "874"
+     },
+     {
+      "nom": "Nicolas Gourdon",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "870",
+      "itra": "873"
+     },
+     {
+      "nom": "Martina Bilora",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "869",
+      "itra": "866"
+     },
+     {
+      "nom": "Laia Montoya",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "852",
+      "itra": "860"
+     },
+     {
+      "nom": "Eloy Martinez Faro",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "845",
+      "itra": "852"
+     },
+     {
+      "nom": "Davide Gadin",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "793",
+      "itra": "703"
+     },
+     {
+      "nom": "Zak Hanna",
+      "sexe": "H",
+      "pays": "Irlande",
+      "utmb": "784",
+      "itra": "844"
+     },
+     {
+      "nom": "Cesare Peter Bettoli",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "784",
+      "itra": "807"
+     },
+     {
+      "nom": "Chiara Regis",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "733",
+      "itra": "746"
+     }
+    ]
+   },
+   {
+    "team": "Craft",
+    "rang_itra": 16,
+    "note_itra": 898.75,
+    "note_itra_arrondie": 899,
+    "rang_utmb": 14,
+    "note_utmb": 899.62,
+    "note_utmb_arrondie": 900,
+    "effectif": 20,
+    "femmes": 8,
+    "hommes": 12,
+    "athletes": [
+     {
+      "nom": "David Sinclair",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "941",
+      "itra": "934"
+     },
+     {
+      "nom": "Ida Nilsson",
+      "sexe": "F",
+      "pays": "Suède",
+      "utmb": "925",
+      "itra": "922"
+     },
+     {
+      "nom": "Emkay Sullivan",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "918",
+      "itra": "892"
+     },
+     {
+      "nom": "Aroa Sio",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "891",
+      "itra": "876"
+     },
+     {
+      "nom": "Jupiter Carera Casas",
+      "sexe": "H",
+      "pays": "Mexique",
+      "utmb": "889",
+      "itra": "868"
+     },
+     {
+      "nom": "Matt Daniels",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "884",
+      "itra": "871"
+     },
+     {
+      "nom": "Linus Hultegard",
+      "sexe": "H",
+      "pays": "Suède",
+      "utmb": "882",
+      "itra": "883"
+     },
+     {
+      "nom": "Genevieve Asselin-Demers",
+      "sexe": "F",
+      "pays": "Canada",
+      "utmb": "874",
+      "itra": "858"
+     },
+     {
+      "nom": "Liping Wang",
+      "sexe": "F",
+      "pays": "Chine",
+      "utmb": "871",
+      "itra": "899"
+     },
+     {
+      "nom": "Tommy Sullivan",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "857",
+      "itra": "842"
+     },
+     {
+      "nom": "Elov Olsson",
+      "sexe": "H",
+      "pays": "Suède",
+      "utmb": "854",
+      "itra": "787"
+     },
+     {
+      "nom": "Grant Barnette",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "839",
+      "itra": "835"
+     },
+     {
+      "nom": "Johan Lantz",
+      "sexe": "H",
+      "pays": "Suède",
+      "utmb": "829",
+      "itra": "824"
+     },
+     {
+      "nom": "Wenjing Yin",
+      "sexe": "F",
+      "pays": "Chine",
+      "utmb": "824",
+      "itra": "877"
+     },
+     {
+      "nom": "Mimmi Kotka",
+      "sexe": "F",
+      "pays": "Suède",
+      "utmb": "805",
+      "itra": "735"
+     },
+     {
+      "nom": "Joacim Lantz",
+      "sexe": "H",
+      "pays": "Suède",
+      "utmb": "803",
+      "itra": "790"
+     },
+     {
+      "nom": "Thomas Rivers Puzey",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "307",
+      "itra": "305"
+     },
+     {
+      "nom": "David Laney",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": null,
+      "itra": null
+     },
+     {
+      "nom": "Tim Tollefson",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": null,
+      "itra": "809"
+     },
+     {
+      "nom": "Mary Denholm",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": null,
+      "itra": "908"
+     }
+    ]
+   },
+   {
+    "team": "Scott",
+    "rang_itra": 17,
+    "note_itra": 897.0,
+    "note_itra_arrondie": 897,
+    "rang_utmb": 15,
+    "note_utmb": 896.38,
+    "note_utmb_arrondie": 896,
+    "effectif": 19,
+    "femmes": 8,
+    "hommes": 11,
+    "athletes": [
+     {
+      "nom": "Madalina Florea",
+      "sexe": "F",
+      "pays": "Roumanie",
+      "utmb": "946",
+      "itra": "933"
+     },
+     {
+      "nom": "Gautier Airiau",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "901",
+      "itra": "904"
+     },
+     {
+      "nom": "Nicolas Molina",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "897",
+      "itra": "891"
+     },
+     {
+      "nom": "Anne-Lise Rousset Séguret",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "894",
+      "itra": "896"
+     },
+     {
+      "nom": "Mattia Tanara",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "892",
+      "itra": "893"
+     },
+     {
+      "nom": "Emilie Bulle",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "886",
+      "itra": "882"
+     },
+     {
+      "nom": "Estel Roig Fortin",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "885",
+      "itra": "894"
+     },
+     {
+      "nom": "Stephan Wenk",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "872",
+      "itra": "867"
+     },
+     {
+      "nom": "Borja Fernández Fernández",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "866",
+      "itra": "863"
+     },
+     {
+      "nom": "Mattia Gianola",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "865",
+      "itra": "878"
+     },
+     {
+      "nom": "Roberta Jacquin",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "865",
+      "itra": "869"
+     },
+     {
+      "nom": "Andy Symonds",
+      "sexe": "H",
+      "pays": "Royaume-Uni",
+      "utmb": "864",
+      "itra": "863"
+     },
+     {
+      "nom": "Maria Christen",
+      "sexe": "F",
+      "pays": "Suisse",
+      "utmb": "857",
+      "itra": "880"
+     },
+     {
+      "nom": "Iris Pessey",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "855",
+      "itra": "787"
+     },
+     {
+      "nom": "Antonin Therond",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "853",
+      "itra": "855"
+     },
+     {
+      "nom": "Boris Orlhac",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "842",
+      "itra": "854"
+     },
+     {
+      "nom": "Augustin Kerhardy",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "841",
+      "itra": "866"
+     },
+     {
+      "nom": "Daniela Rota",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "839",
+      "itra": "859"
+     },
+     {
+      "nom": "Remi Berchet",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "799",
+      "itra": "820"
+     }
+    ]
+   },
+   {
+    "team": "Merrell",
+    "rang_itra": 18,
+    "note_itra": 892.88,
+    "note_itra_arrondie": 893,
+    "rang_utmb": 17,
+    "note_utmb": 891.12,
+    "note_utmb_arrondie": 891,
+    "effectif": 49,
+    "femmes": 21,
+    "hommes": 28,
+    "athletes": [
+     {
+      "nom": "Frederic Tranchand",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "957",
+      "itra": "954"
+     },
+     {
+      "nom": "Tiphaine Bazile",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "907",
+      "itra": "904"
+     },
+     {
+      "nom": "Emilie Mann",
+      "sexe": "F",
+      "pays": "Canada",
+      "utmb": "891",
+      "itra": "865"
+     },
+     {
+      "nom": "Louise Jernberg",
+      "sexe": "F",
+      "pays": "Suède",
+      "utmb": "883",
+      "itra": "867"
+     },
+     {
+      "nom": "Denisa Dragomir",
+      "sexe": "F",
+      "pays": "Roumanie",
+      "utmb": "879",
+      "itra": "903"
+     },
+     {
+      "nom": "Rachel Tomajczyk",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "875",
+      "itra": "865"
+     },
+     {
+      "nom": "Jose Manuel Quispe",
+      "sexe": "H",
+      "pays": "Pérou",
+      "utmb": "874",
+      "itra": "886"
+     },
+     {
+      "nom": "Julien Michelon",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "873",
+      "itra": "874"
+     },
+     {
+      "nom": "Michael Sutton",
+      "sexe": "H",
+      "pays": "Nouvelle-Zélande",
+      "utmb": "860",
+      "itra": "820"
+     },
+     {
+      "nom": "Ariane Wilhem",
+      "sexe": "F",
+      "pays": "Suisse",
+      "utmb": "860",
+      "itra": "859"
+     },
+     {
+      "nom": "Gaspard Ravaux-Ouvray",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "859",
+      "itra": "883"
+     },
+     {
+      "nom": "Olivia Magnone",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "858",
+      "itra": "868"
+     },
+     {
+      "nom": "Celia Balcells Serra",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "857",
+      "itra": "858"
+     },
+     {
+      "nom": "Simon Guignard",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "853",
+      "itra": "856"
+     },
+     {
+      "nom": "Jules Delabelle",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "850",
+      "itra": "868"
+     },
+     {
+      "nom": "Roger Comellas Espelt",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "849",
+      "itra": "849"
+     },
+     {
+      "nom": "Jhosep Mamani",
+      "sexe": "H",
+      "pays": "Pérou",
+      "utmb": "840",
+      "itra": "829"
+     },
+     {
+      "nom": "Louis Théron",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "839",
+      "itra": "850"
+     },
+     {
+      "nom": "Aina Cusí Batlle",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "838",
+      "itra": "860"
+     },
+     {
+      "nom": "Luvsansharav Natsagdorj",
+      "sexe": "H",
+      "pays": "Mongolie",
+      "utmb": "837",
+      "itra": "842"
+     },
+     {
+      "nom": "Manon Campano",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "837",
+      "itra": "855"
+     },
+     {
+      "nom": "Sam Rout",
+      "sexe": "H",
+      "pays": "Nouvelle-Zélande",
+      "utmb": "837",
+      "itra": "838"
+     },
+     {
+      "nom": "Julia Garriga",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "833",
+      "itra": "844"
+     },
+     {
+      "nom": "Harry Jones",
+      "sexe": "H",
+      "pays": "Royaume-Uni",
+      "utmb": "833",
+      "itra": "825"
+     },
+     {
+      "nom": "Josh Potvin",
+      "sexe": "H",
+      "pays": "Canada",
+      "utmb": "833",
+      "itra": "823"
+     },
+     {
+      "nom": "Alexandre Beraud",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "825",
+      "itra": "850"
+     },
+     {
+      "nom": "Lina El Kott Helander",
+      "sexe": "F",
+      "pays": "Suède",
+      "utmb": "823",
+      "itra": "839"
+     },
+     {
+      "nom": "Ari-Pekka Joensuu",
+      "sexe": "H",
+      "pays": "Finlande",
+      "utmb": "815",
+      "itra": "817"
+     },
+     {
+      "nom": "Sanna El Kott Helander",
+      "sexe": "F",
+      "pays": "Suède",
+      "utmb": "812",
+      "itra": "836"
+     },
+     {
+      "nom": "Diego Pazos",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "811",
+      "itra": "817"
+     },
+     {
+      "nom": "Weston Hill",
+      "sexe": "H",
+      "pays": "Nouvelle-Zélande",
+      "utmb": "808",
+      "itra": "805"
+     },
+     {
+      "nom": "Franco Paredes Reyes",
+      "sexe": "H",
+      "pays": "Argentine",
+      "utmb": "800",
+      "itra": null
+     },
+     {
+      "nom": "Alejandro Villarino",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "796",
+      "itra": "817"
+     },
+     {
+      "nom": "Brandon Miller",
+      "sexe": "H",
+      "pays": "Canada",
+      "utmb": "796",
+      "itra": "793"
+     },
+     {
+      "nom": "Tessa Chesser",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "795",
+      "itra": "796"
+     },
+     {
+      "nom": "Mercedes Siegle-Gaither",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "793",
+      "itra": "798"
+     },
+     {
+      "nom": "Carla Esclusa Ballus",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "792",
+      "itra": "795"
+     },
+     {
+      "nom": "Georgina Gabarró",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "790",
+      "itra": "789"
+     },
+     {
+      "nom": "Gustavo Buitrago Arevalo",
+      "sexe": "H",
+      "pays": "Colombie",
+      "utmb": "789",
+      "itra": "824"
+     },
+     {
+      "nom": "Tomomi Bitoh",
+      "sexe": "F",
+      "pays": "Japon",
+      "utmb": "787",
+      "itra": "786"
+     },
+     {
+      "nom": "Fujio Ichige",
+      "sexe": "H",
+      "pays": "Japon",
+      "utmb": "781",
+      "itra": "816"
+     },
+     {
+      "nom": "Morgan Elliott",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "776",
+      "itra": "863"
+     },
+     {
+      "nom": "Ana Maria Pineda",
+      "sexe": "F",
+      "pays": "Colombie",
+      "utmb": "772",
+      "itra": "780"
+     },
+     {
+      "nom": "Cristobal Stack",
+      "sexe": "H",
+      "pays": "Chili",
+      "utmb": "737",
+      "itra": "762"
+     },
+     {
+      "nom": "Wendall Lorenzen",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "707",
+      "itra": "742"
+     },
+     {
+      "nom": "Wonjin Lee",
+      "sexe": "H",
+      "pays": "Corée du Sud",
+      "utmb": "678",
+      "itra": "700"
+     },
+     {
+      "nom": "Minhyuk Baek",
+      "sexe": "H",
+      "pays": "Corée du Sud",
+      "utmb": "659",
+      "itra": "637"
+     },
+     {
+      "nom": "Jessica Griffin",
+      "sexe": "F",
+      "pays": "Nouvelle-Zélande",
+      "utmb": null,
+      "itra": "766"
+     },
+     {
+      "nom": "Ruut Uusitalo",
+      "sexe": "F",
+      "pays": "Finlande",
+      "utmb": null,
+      "itra": "834"
+     }
+    ]
+   },
+   {
+    "team": "Norda",
+    "rang_itra": 19,
+    "note_itra": 884.25,
+    "note_itra_arrondie": 884,
+    "rang_utmb": 19,
+    "note_utmb": 887.75,
+    "note_utmb_arrondie": 888,
+    "effectif": 14,
+    "femmes": 5,
+    "hommes": 9,
+    "athletes": [
+     {
+      "nom": "Rachel Entrekin",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "946",
+      "itra": "945"
+     },
+     {
+      "nom": "Anna Tarasova",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "930",
+      "itra": "931"
+     },
+     {
+      "nom": "Sarah Bergeron-Larouche",
+      "sexe": "F",
+      "pays": "Canada",
+      "utmb": "890",
+      "itra": "895"
+     },
+     {
+      "nom": "Ryan Sullivan",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "874",
+      "itra": "867"
+     },
+     {
+      "nom": "Elliot Cardin",
+      "sexe": "H",
+      "pays": "Canada",
+      "utmb": "873",
+      "itra": "839"
+     },
+     {
+      "nom": "Ethan Peters",
+      "sexe": "H",
+      "pays": "Canada",
+      "utmb": "873",
+      "itra": "872"
+     },
+     {
+      "nom": "Zachary Garner",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "869",
+      "itra": "863"
+     },
+     {
+      "nom": "Arden Young",
+      "sexe": "F",
+      "pays": "Canada",
+      "utmb": "864",
+      "itra": "850"
+     },
+     {
+      "nom": "Richard Lockwood",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "855",
+      "itra": "808"
+     },
+     {
+      "nom": "Matthew Seidel",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "837",
+      "itra": "704"
+     },
+     {
+      "nom": "Clara Caspard",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "823",
+      "itra": "826"
+     },
+     {
+      "nom": "Jean-François Cauchon",
+      "sexe": "H",
+      "pays": "Canada",
+      "utmb": "822",
+      "itra": "829"
+     },
+     {
+      "nom": "Jimmy Elam",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "819",
+      "itra": "789"
+     },
+     {
+      "nom": "Jason Schlarb",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "784",
+      "itra": "793"
+     }
+    ]
+   },
+   {
+    "team": "Cimalp",
+    "rang_itra": 20,
+    "note_itra": 884.0,
+    "note_itra_arrondie": 884,
+    "rang_utmb": 21,
+    "note_utmb": 870.12,
+    "note_utmb_arrondie": 870,
+    "effectif": 33,
+    "femmes": 13,
+    "hommes": 20,
+    "athletes": [
+     {
+      "nom": "Raul Octaviu Butaci",
+      "sexe": "H",
+      "pays": "Roumanie",
+      "utmb": "914",
+      "itra": "910"
+     },
+     {
+      "nom": "Lorenzo Beltrami",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "897",
+      "itra": "918"
+     },
+     {
+      "nom": "Remy Brassac",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "885",
+      "itra": "891"
+     },
+     {
+      "nom": "Maryline Nakache",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "866",
+      "itra": "877"
+     },
+     {
+      "nom": "Théo Le Boudec",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "865",
+      "itra": "885"
+     },
+     {
+      "nom": "Raul Criado Sanchez",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "863",
+      "itra": "867"
+     },
+     {
+      "nom": "Eléa Kopf",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "855",
+      "itra": "866"
+     },
+     {
+      "nom": "Bastien Fleury",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "848",
+      "itra": "853"
+     },
+     {
+      "nom": "Aurélie Grange-Paul",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "843",
+      "itra": "850"
+     },
+     {
+      "nom": "Michelle Hassel",
+      "sexe": "F",
+      "pays": "Allemagne",
+      "utmb": "834",
+      "itra": "838"
+     },
+     {
+      "nom": "Sabine Ehrstrom",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "833",
+      "itra": "863"
+     },
+     {
+      "nom": "Laure Desmurs",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "831",
+      "itra": "841"
+     },
+     {
+      "nom": "Silvia Lara-Diéguez",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "821",
+      "itra": "845"
+     },
+     {
+      "nom": "Baptiste Lorier",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "813",
+      "itra": "835"
+     },
+     {
+      "nom": "Massimo Farcoz",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "812",
+      "itra": "845"
+     },
+     {
+      "nom": "Pascal Egli",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "807",
+      "itra": "820"
+     },
+     {
+      "nom": "Fleury Roux",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "805",
+      "itra": "838"
+     },
+     {
+      "nom": "Andreas Schindler",
+      "sexe": "H",
+      "pays": "Allemagne",
+      "utmb": "798",
+      "itra": "808"
+     },
+     {
+      "nom": "Clément Desille",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "794",
+      "itra": "814"
+     },
+     {
+      "nom": "Alexia Coudray",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "792",
+      "itra": "795"
+     },
+     {
+      "nom": "Cloé Prud'Homme",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "790",
+      "itra": "822"
+     },
+     {
+      "nom": "Laura O Driscoll",
+      "sexe": "F",
+      "pays": "Irlande",
+      "utmb": "788",
+      "itra": "808"
+     },
+     {
+      "nom": "Flavie Bruyneel",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "774",
+      "itra": "804"
+     },
+     {
+      "nom": "Benoît Dupraz",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "767",
+      "itra": "778"
+     },
+     {
+      "nom": "Sylvain Perrin",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "732",
+      "itra": "752"
+     },
+     {
+      "nom": "Grégoire Curmer",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "728",
+      "itra": "727"
+     },
+     {
+      "nom": "Patrick Bohard",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "716",
+      "itra": "776"
+     },
+     {
+      "nom": "Antonio Corti",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "708",
+      "itra": "707"
+     },
+     {
+      "nom": "Hortense Mermillon",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "659",
+      "itra": "721"
+     },
+     {
+      "nom": "Aurélien Sanchez",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "620",
+      "itra": "686"
+     },
+     {
+      "nom": "Sean Clifford",
+      "sexe": "H",
+      "pays": "Irlande",
+      "utmb": "583",
+      "itra": "564"
+     },
+     {
+      "nom": "Marie Dorin-Habert",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": null,
+      "itra": "822"
+     },
+     {
+      "nom": "Matteo Eydallin",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": null,
+      "itra": null
+     }
+    ]
+   },
+   {
+    "team": "Rossignol",
+    "rang_itra": 21,
+    "note_itra": 883.25,
+    "note_itra_arrondie": 883,
+    "rang_utmb": 22,
+    "note_utmb": 869.38,
+    "note_utmb_arrondie": 869,
+    "effectif": 10,
+    "femmes": 4,
+    "hommes": 6,
+    "athletes": [
+     {
+      "nom": "Lucien Mermillon",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "899",
+      "itra": "910"
+     },
+     {
+      "nom": "Laure Paradan",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "879",
+      "itra": "887"
+     },
+     {
+      "nom": "Marine Quintard",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "873",
+      "itra": "877"
+     },
+     {
+      "nom": "Emilie Menuet",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "862",
+      "itra": "877"
+     },
+     {
+      "nom": "Manon Lallement",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "861",
+      "itra": "866"
+     },
+     {
+      "nom": "Lucas Clocher",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "856",
+      "itra": "858"
+     },
+     {
+      "nom": "Alexandre Meyleu",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "856",
+      "itra": "864"
+     },
+     {
+      "nom": "Goulwen Kerneguez",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "854",
+      "itra": "868"
+     },
+     {
+      "nom": "Paul Burette",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "808",
+      "itra": "835"
+     },
+     {
+      "nom": "Benoit Chauvet",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "788",
+      "itra": "812"
+     }
+    ]
+   },
+   {
+    "team": "Mount to Coast",
+    "rang_itra": 22,
+    "note_itra": 882.5,
+    "note_itra_arrondie": 883,
+    "rang_utmb": 20,
+    "note_utmb": 882.25,
+    "note_utmb_arrondie": 882,
+    "effectif": 21,
+    "femmes": 7,
+    "hommes": 14,
+    "athletes": [
+     {
+      "nom": "Raul Octaviu Butaci",
+      "sexe": "H",
+      "pays": "Roumanie",
+      "utmb": "914",
+      "itra": "910"
+     },
+     {
+      "nom": "Canyon Woodward",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "907",
+      "itra": "898"
+     },
+     {
+      "nom": "Ragna Debats",
+      "sexe": "F",
+      "pays": "Pays-Bas",
+      "utmb": "890",
+      "itra": "847"
+     },
+     {
+      "nom": "Mario Olmedo Sancha",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "886",
+      "itra": "855"
+     },
+     {
+      "nom": "Corentin Play",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "876",
+      "itra": "883"
+     },
+     {
+      "nom": "Meg Eckert",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "873",
+      "itra": "880"
+     },
+     {
+      "nom": "Lea Duhet",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "870",
+      "itra": "866"
+     },
+     {
+      "nom": "Imogen Ainsworth",
+      "sexe": "F",
+      "pays": "Royaume-Uni",
+      "utmb": "857",
+      "itra": "857"
+     },
+     {
+      "nom": "Kevin Vermeulen",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "853",
+      "itra": "851"
+     },
+     {
+      "nom": "Baptiste Petitjean",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "853",
+      "itra": "856"
+     },
+     {
+      "nom": "Thibault Athané",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "845",
+      "itra": "867"
+     },
+     {
+      "nom": "Simone Troxler",
+      "sexe": "F",
+      "pays": "Suisse",
+      "utmb": "841",
+      "itra": "841"
+     },
+     {
+      "nom": "Jordi Gamito Baus",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "820",
+      "itra": "829"
+     },
+     {
+      "nom": "Cody Poskin",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "805",
+      "itra": "801"
+     },
+     {
+      "nom": "Kilian Korth",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "805",
+      "itra": "808"
+     },
+     {
+      "nom": "Robin Fournier",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "803",
+      "itra": "869"
+     },
+     {
+      "nom": "Haroldas Subertas",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "801",
+      "itra": "766"
+     },
+     {
+      "nom": "Matthis Granet",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "741",
+      "itra": "776"
+     },
+     {
+      "nom": "Jeff Garmire",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "696",
+      "itra": "680"
+     },
+     {
+      "nom": "Manuela Vilaseca",
+      "sexe": "F",
+      "pays": "Brésil",
+      "utmb": null,
+      "itra": "795"
+     },
+     {
+      "nom": "Caroline Alcorta",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": null,
+      "itra": "880"
+     }
+    ]
+   },
+   {
+    "team": "Wise",
+    "rang_itra": 23,
+    "note_itra": 866.5,
+    "note_itra_arrondie": 867,
+    "rang_utmb": 25,
+    "note_utmb": 851.0,
+    "note_utmb_arrondie": 851,
+    "effectif": 21,
+    "femmes": 7,
+    "hommes": 14,
+    "athletes": [
+     {
+      "nom": "Maelle Deruaz",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "883",
+      "itra": "874"
+     },
+     {
+      "nom": "Corentin Play",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "876",
+      "itra": "883"
+     },
+     {
+      "nom": "Johann Baujard",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "865",
+      "itra": "898"
+     },
+     {
+      "nom": "Xavier Bartoli",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "845",
+      "itra": "868"
+     },
+     {
+      "nom": "Thibault Athané",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "845",
+      "itra": "867"
+     },
+     {
+      "nom": "Sylvain Court",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "835",
+      "itra": "847"
+     },
+     {
+      "nom": "Celia Gigout",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "834",
+      "itra": "842"
+     },
+     {
+      "nom": "Pauline Grardel",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "829",
+      "itra": "852"
+     },
+     {
+      "nom": "Viva De Moustier",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "825",
+      "itra": "842"
+     },
+     {
+      "nom": "Aurelie Delattaignant",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "812",
+      "itra": "812"
+     },
+     {
+      "nom": "Romain Bodet",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "808",
+      "itra": "820"
+     },
+     {
+      "nom": "Enzo De Pizzol",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "802",
+      "itra": "815"
+     },
+     {
+      "nom": "Camille Martins",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "791",
+      "itra": "797"
+     },
+     {
+      "nom": "Laurent Mendez",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "777",
+      "itra": "799"
+     },
+     {
+      "nom": "Candide Gabioud",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "763",
+      "itra": "773"
+     },
+     {
+      "nom": "Axelle Nardoux",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "760",
+      "itra": "785"
+     },
+     {
+      "nom": "Alexis Baron",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "757",
+      "itra": "777"
+     },
+     {
+      "nom": "Adrien Lebreton",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "754",
+      "itra": "758"
+     },
+     {
+      "nom": "Hugo Staes",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "744",
+      "itra": "760"
+     },
+     {
+      "nom": "Nicolas Lehmann",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "740",
+      "itra": "717"
+     },
+     {
+      "nom": "Lohan Bicand",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "658",
+      "itra": "665"
+     }
+    ]
+   },
+   {
+    "team": "Inov-8",
+    "rang_itra": 24,
+    "note_itra": 866.0,
+    "note_itra_arrondie": 866,
+    "rang_utmb": 24,
+    "note_utmb": 854.75,
+    "note_utmb_arrondie": 855,
+    "effectif": 19,
+    "femmes": 13,
+    "hommes": 6,
+    "athletes": [
+     {
+      "nom": "Yannick Noel",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "911",
+      "itra": "902"
+     },
+     {
+      "nom": "Clovis Chaverot",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "883",
+      "itra": "904"
+     },
+     {
+      "nom": "Magali Mellon",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "881",
+      "itra": "885"
+     },
+     {
+      "nom": "Anna Mazel",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "847",
+      "itra": "862"
+     },
+     {
+      "nom": "Ludvik Fernandes",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "840",
+      "itra": "878"
+     },
+     {
+      "nom": "Laure Rebuffet",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "832",
+      "itra": "842"
+     },
+     {
+      "nom": "Laura Marzari",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "827",
+      "itra": "847"
+     },
+     {
+      "nom": "Laura Mayniel",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "823",
+      "itra": "836"
+     },
+     {
+      "nom": "Laury Eloy",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "818",
+      "itra": "838"
+     },
+     {
+      "nom": "Camille Guy",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "807",
+      "itra": "835"
+     },
+     {
+      "nom": "Emmanuel Gault",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "806",
+      "itra": "784"
+     },
+     {
+      "nom": "Elise Delannoy",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "801",
+      "itra": "809"
+     },
+     {
+      "nom": "Astrid Renet",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "795",
+      "itra": "836"
+     },
+     {
+      "nom": "Thibaut Witvoet",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "770",
+      "itra": "800"
+     },
+     {
+      "nom": "Marine Coquard",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "756",
+      "itra": "781"
+     },
+     {
+      "nom": "Diane Witvoet",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "754",
+      "itra": "781"
+     },
+     {
+      "nom": "Nicolas Pennequin",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "676",
+      "itra": "660"
+     },
+     {
+      "nom": "Lisa Boilletot",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "665",
+      "itra": "719"
+     },
+     {
+      "nom": "Lucie Bidault",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": null,
+      "itra": "851"
+     }
+    ]
+   },
+   {
+    "team": "Arc’teryx",
+    "rang_itra": 25,
+    "note_itra": 861.0,
+    "note_itra_arrondie": 861,
+    "rang_utmb": 23,
+    "note_utmb": 858.0,
+    "note_utmb_arrondie": 858,
+    "effectif": 17,
+    "femmes": 10,
+    "hommes": 7,
+    "athletes": [
+     {
+      "nom": "Jazmine Lowther",
+      "sexe": "F",
+      "pays": "Canada",
+      "utmb": "910",
+      "itra": "913"
+     },
+     {
+      "nom": "Jane Maus",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "904",
+      "itra": "902"
+     },
+     {
+      "nom": "Elise Poncet",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "887",
+      "itra": "887"
+     },
+     {
+      "nom": "Emma Cook Clarke",
+      "sexe": "F",
+      "pays": "Canada",
+      "utmb": "884",
+      "itra": "883"
+     },
+     {
+      "nom": "Natalie Beadle",
+      "sexe": "F",
+      "pays": "Royaume-Uni",
+      "utmb": "875",
+      "itra": "883"
+     },
+     {
+      "nom": "Johanna Ehrenklau",
+      "sexe": "F",
+      "pays": "Allemagne",
+      "utmb": "857",
+      "itra": "874"
+     },
+     {
+      "nom": "Martin Kern",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "845",
+      "itra": "842"
+     },
+     {
+      "nom": "Edoardo Rossano",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "827",
+      "itra": "848"
+     },
+     {
+      "nom": "Fuzhao Xiang",
+      "sexe": "F",
+      "pays": "Chine",
+      "utmb": "823",
+      "itra": "811"
+     },
+     {
+      "nom": "Jessie McAuley",
+      "sexe": "H",
+      "pays": "Canada",
+      "utmb": "801",
+      "itra": "763"
+     },
+     {
+      "nom": "Florian Reichert",
+      "sexe": "H",
+      "pays": "Allemagne",
+      "utmb": "755",
+      "itra": "768"
+     },
+     {
+      "nom": "Janelle Smiley",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": null,
+      "itra": null
+     },
+     {
+      "nom": "Eric Carter",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": null,
+      "itra": null
+     },
+     {
+      "nom": "Johanna Astrom",
+      "sexe": "F",
+      "pays": "Suède",
+      "utmb": null,
+      "itra": "777"
+     },
+     {
+      "nom": "Kyle Richardson",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": null,
+      "itra": null
+     },
+     {
+      "nom": "Amelia Young",
+      "sexe": "F",
+      "pays": "Australie",
+      "utmb": null,
+      "itra": "601"
+     },
+     {
+      "nom": "Adam Campbell",
+      "sexe": "H",
+      "pays": "Canada",
+      "utmb": null,
+      "itra": "612"
+     }
+    ]
+   },
+   {
+    "team": "Topo",
+    "rang_itra": 26,
+    "note_itra": 820.88,
+    "note_itra_arrondie": 821,
+    "rang_utmb": 26,
+    "note_utmb": 813.5,
+    "note_utmb_arrondie": 814,
+    "effectif": 12,
+    "femmes": 4,
+    "hommes": 8,
+    "athletes": [
+     {
+      "nom": "Anne-Cécile Thevenot",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "886",
+      "itra": "898"
+     },
+     {
+      "nom": "Théo Le Boudec",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "865",
+      "itra": "885"
+     },
+     {
+      "nom": "Tanguy Warin",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "852",
+      "itra": "823"
+     },
+     {
+      "nom": "Aline Coquard",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "829",
+      "itra": "849"
+     },
+     {
+      "nom": "Cédric Chavet",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "815",
+      "itra": "809"
+     },
+     {
+      "nom": "Laëtitia Le Corre",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "771",
+      "itra": "790"
+     },
+     {
+      "nom": "Mael Samzun",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "761",
+      "itra": "776"
+     },
+     {
+      "nom": "Fabrice Fauser",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "749",
+      "itra": "760"
+     },
+     {
+      "nom": "Eve-Marie Dal Gobbo",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "736",
+      "itra": "751"
+     },
+     {
+      "nom": "Tom Lacombe",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "727",
+      "itra": "710"
+     },
+     {
+      "nom": "Renaud Rouanet",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "714",
+      "itra": "719"
+     },
+     {
+      "nom": "Luca Papi",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "701",
+      "itra": "756"
+     }
+    ]
+   },
+   {
+    "team": "Scarpa",
+    "rang_itra": 27,
+    "note_itra": 790.38,
+    "note_itra_arrondie": 790,
+    "rang_utmb": 27,
+    "note_utmb": 792.88,
+    "note_utmb_arrondie": 793,
+    "effectif": 10,
+    "femmes": 3,
+    "hommes": 7,
+    "athletes": [
+     {
+      "nom": "Luca Del Pero",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "925",
+      "itra": "926"
+     },
+     {
+      "nom": "Aurélien Dunand-Pallaz",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "921",
+      "itra": "919"
+     },
+     {
+      "nom": "Peter Frano",
+      "sexe": "H",
+      "pays": "Slovaquie",
+      "utmb": "919",
+      "itra": "914"
+     },
+     {
+      "nom": "Marcos Villamuera",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "899",
+      "itra": "901"
+     },
+     {
+      "nom": "Claudia Corral Hodar",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "891",
+      "itra": "882"
+     },
+     {
+      "nom": "Hillary Gerardi",
+      "sexe": "F",
+      "pays": "États-Unis",
+      "utmb": "890",
+      "itra": "890"
+     },
+     {
+      "nom": "Anna Hofer",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "890",
+      "itra": "881"
+     },
+     {
+      "nom": "Philipp Ausserhofer",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "871",
+      "itra": "882"
+     },
+     {
+      "nom": "Andre Rodrigues",
+      "sexe": "H",
+      "pays": "Portugal",
+      "utmb": "866",
+      "itra": "859"
+     },
+     {
+      "nom": "Helio Fumo",
+      "sexe": "H",
+      "pays": "Portugal",
+      "utmb": "828",
+      "itra": "858"
+     }
+    ]
+   },
+   {
+    "team": "Nnormal",
+    "rang_itra": 28,
+    "note_itra": 784.25,
+    "note_itra_arrondie": 784,
+    "rang_utmb": 28,
+    "note_utmb": 787.25,
+    "note_utmb_arrondie": 787,
+    "effectif": 6,
+    "femmes": 3,
+    "hommes": 3,
+    "athletes": [
+     {
+      "nom": "Elhousine Elazzaoui",
+      "sexe": "H",
+      "pays": "Maroc",
+      "utmb": "967",
+      "itra": "952"
+     },
+     {
+      "nom": "Kilian Jornet Burgada",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "947",
+      "itra": "939"
+     },
+     {
+      "nom": "Joyce Muthoni Njeru",
+      "sexe": "F",
+      "pays": "Kenya",
+      "utmb": "931",
+      "itra": "925"
+     },
+     {
+      "nom": "Lucille Germain",
+      "sexe": "F",
+      "pays": "France",
+      "utmb": "904",
+      "itra": "915"
+     },
+     {
+      "nom": "Emelie Forsberg",
+      "sexe": "F",
+      "pays": "Suède",
+      "utmb": "883",
+      "itra": "886"
+     },
+     {
+      "nom": "Dakota Jones",
+      "sexe": "H",
+      "pays": "États-Unis",
+      "utmb": "879",
+      "itra": "887"
+     }
+    ]
+   },
+   {
+    "team": "Compressport",
+    "rang_itra": 29,
+    "note_itra": 770.25,
+    "note_itra_arrondie": 770,
+    "rang_utmb": 29,
+    "note_utmb": 760.88,
+    "note_utmb_arrondie": 761,
+    "effectif": 7,
+    "femmes": 3,
+    "hommes": 4,
+    "athletes": [
+     {
+      "nom": "Aurélien Dunand-Pallaz",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "921",
+      "itra": "919"
+     },
+     {
+      "nom": "Theres Leboeuf",
+      "sexe": "F",
+      "pays": "Suisse",
+      "utmb": "913",
+      "itra": "912"
+     },
+     {
+      "nom": "Lorenzo Beltrami",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "897",
+      "itra": "918"
+     },
+     {
+      "nom": "Helene Dassy",
+      "sexe": "F",
+      "pays": "Belgique",
+      "utmb": "870",
+      "itra": "870"
+     },
+     {
+      "nom": "Ariane Wilhem",
+      "sexe": "F",
+      "pays": "Suisse",
+      "utmb": "860",
+      "itra": "859"
+     },
+     {
+      "nom": "Helio Fumo",
+      "sexe": "H",
+      "pays": "Portugal",
+      "utmb": "828",
+      "itra": "858"
+     },
+     {
+      "nom": "Diego Pazos",
+      "sexe": "H",
+      "pays": "Suisse",
+      "utmb": "811",
+      "itra": "817"
+     }
+    ]
+   },
+   {
+    "team": "Vibram",
+    "rang_itra": 30,
+    "note_itra": 756.12,
+    "note_itra_arrondie": 756,
+    "rang_utmb": 30,
+    "note_utmb": 731.25,
+    "note_utmb_arrondie": 731,
+    "effectif": 11,
+    "femmes": 3,
+    "hommes": 8,
+    "athletes": [
+     {
+      "nom": "Riccardo Montani",
+      "sexe": "H",
+      "pays": "Italie",
+      "utmb": "861",
+      "itra": "887"
+     },
+     {
+      "nom": "Maite Maiora Elizondo",
+      "sexe": "F",
+      "pays": "Espagne",
+      "utmb": "859",
+      "itra": "858"
+     },
+     {
+      "nom": "Sergi Garcia Terrones",
+      "sexe": "H",
+      "pays": "Espagne",
+      "utmb": "843",
+      "itra": "846"
+     },
+     {
+      "nom": "Gediminas Grinius",
+      "sexe": "H",
+      "pays": "Lituanie",
+      "utmb": "839",
+      "itra": "832"
+     },
+     {
+      "nom": "Ruifang Zhou",
+      "sexe": "F",
+      "pays": "Chine",
+      "utmb": "830",
+      "itra": "862"
+     },
+     {
+      "nom": "Natalia Mastrota",
+      "sexe": "F",
+      "pays": "Italie",
+      "utmb": "829",
+      "itra": "846"
+     },
+     {
+      "nom": "Xingzhi Bai",
+      "sexe": "H",
+      "pays": "Chine",
+      "utmb": "823",
+      "itra": "854"
+     },
+     {
+      "nom": "Weiqiang Zhang",
+      "sexe": "H",
+      "pays": "Chine",
+      "utmb": "812",
+      "itra": "855"
+     },
+     {
+      "nom": "Scotty Hawker",
+      "sexe": "H",
+      "pays": "Nouvelle-Zélande",
+      "utmb": "810",
+      "itra": "826"
+     },
+     {
+      "nom": "Vincent Loustau",
+      "sexe": "H",
+      "pays": "France",
+      "utmb": "801",
+      "itra": "867"
+     },
+     {
+      "nom": "Song Li",
+      "sexe": "H",
+      "pays": "Chine",
+      "utmb": "759",
+      "itra": "843"
+     }
+    ]
+   }
+  ],
+  "source_effectifs": "Liste WordPress de Nicolas Fréret, collée le 22/12/2026 (liste-nicolas-wordpress.html)"
+ },
+ "mercato": [
+  {
+   "date": "2026-12-21",
+   "athlete": "Trym Dalset Lødøen",
+   "drapeau": "🇳🇴",
+   "type": "départ",
+   "depart": "Dynafit",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Départ fin 2026 annoncé par la marque, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/p/DhNzlC3CGua/"
+  },
+  {
+   "date": "2026-12-21",
+   "athlete": "Tommy Sullivan",
+   "drapeau": "🇺🇸",
+   "type": "départ",
+   "depart": "Craft",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Relevé iRunFar, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.irunfar.com/the-split-sheet-december-21-2026"
+  },
+  {
+   "date": "2026-12-21",
+   "athlete": "Tobias Geiser",
+   "drapeau": "🇮🇹",
+   "type": "départ",
+   "depart": "Dynafit",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Départ fin 2026 annoncé par la marque, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/p/DhNzlC3CGua/"
+  },
+  {
+   "date": "2026-12-21",
+   "athlete": "Sebastian Krogvig",
+   "drapeau": "🇳🇴",
+   "type": "départ",
+   "depart": "Dynafit",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Départ fin 2026 annoncé par la marque, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/p/DhNzlC3CGua/"
+  },
+  {
+   "date": "2026-12-21",
+   "athlete": "Scotty Hawker",
+   "drapeau": "🇳🇿",
+   "type": "départ",
+   "depart": "Vibram",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Relevé iRunFar, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.irunfar.com/the-split-sheet-december-21-2026"
+  },
+  {
+   "date": "2026-12-21",
+   "athlete": "Maëlle Beauvir",
+   "drapeau": "🇫🇷",
+   "type": "départ",
+   "depart": "New Balance",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Après quatre ans, destination non annoncée, 100 % trail",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/p/DhOEo_tHsnM/"
+  },
+  {
+   "date": "2026-12-21",
+   "athlete": "Lauren Puretz",
+   "drapeau": "🇺🇸",
+   "type": "arrivée",
+   "depart": null,
+   "arrivee": "Mount to Coast",
+   "statut": "officiel",
+   "note": "Relevé iRunFar, équipe de départ non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.irunfar.com/the-split-sheet-december-21-2026"
+  },
+  {
+   "date": "2026-12-21",
+   "athlete": "Jon Noll",
+   "drapeau": "🇺🇸",
+   "type": "arrivée",
+   "depart": null,
+   "arrivee": "Mount to Coast",
+   "statut": "officiel",
+   "note": "Relevé iRunFar, équipe de départ non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.irunfar.com/the-split-sheet-december-21-2026"
+  },
+  {
+   "date": "2026-12-21",
+   "athlete": "Jan Ballbè",
+   "drapeau": "🇪🇸",
+   "type": "départ",
+   "depart": "Dynafit",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Départ fin 2026 annoncé par la marque, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/p/DhNzlC3CGua/"
+  },
+  {
+   "date": "2026-12-21",
+   "athlete": "Ida Nilsson",
+   "drapeau": "🇸🇪",
+   "type": "départ",
+   "depart": "Craft",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Relevé iRunFar, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.irunfar.com/the-split-sheet-december-21-2026"
+  },
+  {
+   "date": "2026-12-21",
+   "athlete": "Grant Barnette",
+   "drapeau": "🇺🇸",
+   "type": "départ",
+   "depart": "Craft",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Relevé iRunFar, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.irunfar.com/the-split-sheet-december-21-2026"
+  },
+  {
+   "date": "2026-12-21",
+   "athlete": "Gediminas Grinius",
+   "drapeau": "🇱🇹",
+   "type": "départ",
+   "depart": "Vibram",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Relevé iRunFar, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.irunfar.com/the-split-sheet-december-21-2026"
+  },
+  {
+   "date": "2026-12-21",
+   "athlete": "EmKay Sullivan",
+   "drapeau": "🇺🇸",
+   "type": "départ",
+   "depart": "Craft",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Relevé iRunFar, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.irunfar.com/the-split-sheet-december-21-2026"
+  },
+  {
+   "date": "2026-12-21",
+   "athlete": "Becca Bramley",
+   "drapeau": "",
+   "type": "arrivée",
+   "depart": null,
+   "arrivee": "Mount to Coast",
+   "statut": "officiel",
+   "note": "Relevé iRunFar, équipe de départ non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.irunfar.com/the-split-sheet-december-21-2026"
+  },
+  {
+   "date": "2026-12-21",
+   "athlete": "Antonia Niedermaier",
+   "drapeau": "🇩🇪",
+   "type": "départ",
+   "depart": "Dynafit",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Départ fin 2026 annoncé par la marque, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/p/DhNzlC3CGua/"
+  },
+  {
+   "date": "2026-12-18",
+   "athlete": "Theres Leboeuf",
+   "drapeau": "🇨🇭",
+   "type": "prolongation",
+   "depart": "Compressport",
+   "arrivee": "Compressport",
+   "statut": "officiel",
+   "note": "Sponsor secondaire, durée non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/stories/theresleboeuf/4055021462570998538"
+  },
+  {
+   "date": "2026-12-15",
+   "athlete": "Hayden Hawks",
+   "drapeau": "🇺🇸",
+   "type": "arrivée",
+   "depart": "Hoka",
+   "arrivee": "SunGod",
+   "statut": "officiel",
+   "note": "Sponsor secondaire lunettes, reste chez Hoka",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/p/Dg8s7Pixl5d/"
+  },
+  {
+   "date": "2026-12-15",
+   "athlete": "Adriana Moser",
+   "drapeau": "",
+   "type": "départ",
+   "depart": "Altra",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Après cinq ans, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/p/Dg-MdcliCku/"
+  },
+  {
+   "date": "2026-12-14",
+   "athlete": "Tim Tollefson",
+   "drapeau": "🇺🇸",
+   "type": "départ",
+   "depart": "Craft",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Relevé iRunFar, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.irunfar.com/this-week-in-running-december-14-2026"
+  },
+  {
+   "date": "2026-12-14",
+   "athlete": "Annie Hughes",
+   "drapeau": "🇺🇸",
+   "type": "départ",
+   "depart": "Hoka",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Relevé iRunFar, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.irunfar.com/this-week-in-running-december-14-2026"
+  },
+  {
+   "date": "2026-12-09",
+   "athlete": "Weiqiang Zhang",
+   "drapeau": "🇨🇳",
+   "type": "arrivée",
+   "depart": "Vibram",
+   "arrivee": "Nitecore",
+   "statut": "officiel",
+   "note": "Sponsor secondaire lampes",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.nitecore.com/article/Weiqiang-Zhang"
+  },
+  {
+   "date": "2026-12-09",
+   "athlete": "Léo Tuaz",
+   "drapeau": "🇫🇷",
+   "type": "départ",
+   "depart": "Colibri Trail Academy",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Trois ans, recul du haut niveau en 2027 selon l'academy",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/p/DgvEMg8k2EW/"
+  },
+  {
+   "date": "2026-12-09",
+   "athlete": "Jules Mongellaz",
+   "drapeau": "🇫🇷",
+   "type": "départ",
+   "depart": "Colibri Trail Academy",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Quatre ans, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/p/DgvEL9CjbZ4/"
+  },
+  {
+   "date": "2026-12-09",
+   "athlete": "Eva Delafosse",
+   "drapeau": "🇫🇷",
+   "type": "départ",
+   "depart": "Colibri Trail Academy",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Deux ans dans l'academy, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/p/DgvEMg8k2EW/"
+  },
+  {
+   "date": "2026-12-09",
+   "athlete": "Denisa Dragomir",
+   "drapeau": "🇷🇴",
+   "type": "départ",
+   "depart": "Merrell",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/p/DguDAhjiGiY/"
+  },
+  {
+   "date": "2026-12-05",
+   "athlete": "Jack Scott",
+   "drapeau": "🇬🇧",
+   "type": "départ",
+   "depart": "Inov-8",
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Après six ans, destination non annoncée",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/p/Dgii_cgR_BR/"
+  },
+  {
+   "date": "2026-12-03",
+   "athlete": "Ryan Montgomery",
+   "drapeau": "🇺🇸",
+   "type": "arrivée",
+   "depart": null,
+   "arrivee": "Kiprun",
+   "statut": "officiel",
+   "note": "Trois ans, début indiqué au 01/01/2027, premier Américain de la marque",
+   "source": "Registre mercato Distances+",
+   "lien": null
+  },
+  {
+   "date": "2026-11-29",
+   "athlete": "Stian Angermund",
+   "drapeau": "🇳🇴",
+   "type": "retraite",
+   "depart": null,
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Fin de carrière professionnelle, reconversion coaching",
+   "source": "Registre mercato Distances+",
+   "lien": "https://lepasdesaigles.fr/courses-trail-808132-stian-angermund-raccroche-le-double-champion-du-monde-de-trail-court-quitte-le-circuit"
+  },
+  {
+   "date": "2026-11-25",
+   "athlete": "Courtney Olsen",
+   "drapeau": "🇺🇸",
+   "type": "arrivée",
+   "depart": null,
+   "arrivee": "Satisfy",
+   "statut": "officiel",
+   "note": "Championne du monde du 100 km 2026",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/p/DgK6NQokfur/"
+  },
+  {
+   "date": "2026-11-16",
+   "athlete": "Jordi Gamito",
+   "drapeau": "🇪🇸",
+   "type": "retraite",
+   "depart": null,
+   "arrivee": null,
+   "statut": "officiel",
+   "note": "Retraite après 14 ans, dernière année en 2027",
+   "source": "Registre mercato Distances+",
+   "lien": "https://runningvalencia.com/en/news/jordi-gamito-retires-ultra-trail/"
+  },
+  {
+   "date": "2026-11-07",
+   "athlete": "Hayden Hawks",
+   "drapeau": "🇺🇸",
+   "type": "prolongation",
+   "depart": "Hoka",
+   "arrivee": "Hoka",
+   "statut": "officiel",
+   "note": "Nouveau contrat long terme après 10 ans, quatre ans selon podcast",
+   "source": "Registre mercato Distances+",
+   "lien": "https://creators.spotify.com/pod/profile/thenextaidstation/episodes/Hayden-Hawks-on-UROY--Backyard-Ultras---Knowing-when-to-Slow-Down-e3truk0"
+  },
+  {
+   "date": "2026-11-04",
+   "athlete": "Théo Detienne",
+   "drapeau": "🇫🇷",
+   "type": "arrivée",
+   "depart": "Brooks",
+   "arrivee": "Red Bull",
+   "statut": "officiel",
+   "note": "Sponsor ajouté, reste chez Brooks",
+   "source": "Registre mercato Distances+",
+   "lien": "https://www.instagram.com/reel/DfU1FEso8_0/"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mercato trail 2027 — Distances+</title>
+<style>
+:root{--bleu:#0726DB;--vert:#00E6A6;--fond:#f4f6ff;--texte:#10142b}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--fond);color:var(--texte)}
+header{background:var(--bleu);color:#fff;padding:22px 18px}header h1{margin:0;font-size:26px;letter-spacing:.02em}header p{margin:6px 0 0;opacity:.92;max-width:900px}
+.badge{display:inline-block;background:var(--vert);color:#04231a;font-weight:700;border-radius:999px;padding:2px 10px;font-size:12px}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:14px 18px 0}nav button{border:2px solid var(--bleu);background:#fff;color:var(--bleu);font-weight:700;border-radius:999px;padding:8px 16px;cursor:pointer}nav button.actif{background:var(--bleu);color:#fff}
+main{padding:16px 18px 40px;max-width:1180px;margin:auto}
+.outils{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.outils input,.outils select{padding:9px 12px;border:1px solid #c6cdf5;border-radius:10px;background:#fff;font-size:15px}
+.carte{background:#fff;border-radius:14px;padding:14px 16px;margin-bottom:10px;box-shadow:0 1px 4px rgba(7,38,219,.10)}
+.date{color:var(--bleu);font-weight:700;font-size:13px}.type{font-weight:800;text-transform:uppercase;font-size:12px;border-radius:6px;padding:2px 7px}
+.depart{background:#ffe3e3}.arrivee{background:var(--vert)}.prolongation{background:#dbe4ff}.retraite{background:#eee}
+.fleche{color:var(--bleu);font-weight:800}.note{color:#444;font-size:14px;margin-top:4px}a{color:var(--bleu)}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
+.team h3{margin:0 0 4px}.compteurs{font-size:13px;color:#333;margin-bottom:8px}
+.ath{font-size:14px;padding:2px 0}.barre{text-decoration:line-through;color:#999}.tag{font-size:11px;font-weight:700;border-radius:5px;padding:1px 5px}.tag-dep{background:#ffe3e3}.tag-arr{background:var(--vert)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}th{background:var(--bleu);color:#fff;text-align:left;padding:10px}td{padding:8px 10px;border-top:1px solid #e4e8ff}
+.mention{background:#fff8db;border-left:5px solid #e6c200;padding:12px 14px;border-radius:10px;margin-bottom:14px}
+footer{padding:0 18px 30px;color:#555;font-size:13px;max-width:1180px;margin:auto}
+</style></head><body>
+<header><span class="badge">DISTANCES+</span><h1>Mercato trail 2027</h1>
+<p>Suivi évolutif des mouvements <strong>officiels</strong> : qui part, qui arrive, équipe par équipe. Mis à jour le <span id="maj"></span>. Les signaux non officiels n'apparaissent pas ici.</p></header>
+<nav>
+<button data-vue="mercato" class="actif">Mercato 2027</button>
+<button data-vue="equipes">Équipes</button>
+<button data-vue="classement">Classement T4 figé</button>
+</nav>
+<main>
+<section id="vue-mercato">
+<div class="outils">
+<input id="recherche" type="search" placeholder="Rechercher un athlète…">
+<select id="filtre-type"><option value="">Tous les mouvements</option><option value="départ">Départs</option><option value="arrivée">Arrivées</option><option value="prolongation">Prolongations</option><option value="retraite">Retraites</option></select>
+<select id="filtre-team"><option value="">Toutes les équipes</option></select>
+</div>
+<div id="fil"></div>
+</section>
+<section id="vue-equipes" hidden>
+<div class="mention">Effectifs 2026 de référence : liste de Nicolas Fréret du 22/12/2026, figés pour le classement T4 (index Enduraw relevés le 16/12/2026). Les départs officiels sont barrés et étiquetés, les arrivées officielles ajoutées en vert. Ce n'est pas un nouveau classement.</div>
+<div class="grille" id="equipes"></div>
+</section>
+<section id="vue-classement" hidden>
+<div class="mention" id="mention-classement"></div>
+<table><thead><tr><th>Rang ITRA</th><th>Équipe</th><th>Note ITRA</th><th>Rang UTMB</th><th>Note UTMB</th><th>Effectif 2026</th></tr></thead><tbody id="classement"></tbody></table>
+</section>
+</main>
+<footer>Source classement : Enduraw, index relevés le 16/12/2026. Source mercato : annonces officielles des athlètes, équipes et marques, recensées par Distances+.</footer>
+<script>
+const DONNEES = /*__DONNEES__*/;
+const $=s=>document.querySelector(s);
+const fmt=d=>new Date(d+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"});
+$("#maj").textContent=fmt(DONNEES.maj);
+$("#mention-classement").textContent=DONNEES.classement_fige.mention+" Source : "+DONNEES.classement_fige.source+".";
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
+ document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("actif",x===b));
+ ["mercato","equipes","classement"].forEach(v=>$("#vue-"+v).hidden=v!==b.dataset.vue);
+});
+const teamsMercato=[...new Set(DONNEES.mercato.flatMap(m=>[m.depart,m.arrivee]).filter(Boolean))].sort();
+teamsMercato.forEach(t=>{const o=document.createElement("option");o.value=t;o.textContent=t;$("#filtre-team").appendChild(o);});
+function rendreFil(){
+ const q=$("#recherche").value.toLowerCase(),ty=$("#filtre-type").value,tm=$("#filtre-team").value;
+ const liste=DONNEES.mercato.filter(m=>(!q||m.athlete.toLowerCase().includes(q))&&(!ty||m.type===ty)&&(!tm||m.depart===tm||m.arrivee===tm));
+ $("#fil").innerHTML=liste.length?liste.map(m=>{
+  const trajet=m.type==="retraite"?"retraite":((m.depart||"—")+' <span class="fleche">→</span> '+(m.arrivee||"destination non annoncée"));
+  const cls=m.type==="départ"?"depart":m.type==="arrivée"?"arrivee":m.type;
+  return `<article class="carte"><div class="date">${fmt(m.date)}</div><div><span class="type ${cls}">${m.type}</span> <strong>${m.athlete} ${m.drapeau||""}</strong> — ${trajet}</div>${m.note?`<div class="note">${m.note}</div>`:""}${m.lien?`<div class="note"><a href="${m.lien}" target="_blank" rel="noopener">Annonce officielle</a></div>`:""}</article>`;
+ }).join(""):'<div class="carte">Aucun mouvement officiel pour ces filtres.</div>';
+}
+["recherche","filtre-type","filtre-team"].forEach(id=>$("#"+id).addEventListener("input",rendreFil));
+rendreFil();
+// Équipes
+const departs={},arrivees={};
+DONNEES.mercato.forEach(m=>{
+ if(m.type==="départ"&&m.depart)(departs[m.depart]=departs[m.depart]||[]).push(m.athlete);
+ if(m.type==="arrivée"&&m.arrivee)(arrivees[m.arrivee]=arrivees[m.arrivee]||[]).push(m);
+});
+const nomsTeams=new Set(DONNEES.classement_fige.teams.map(t=>t.team));
+let cartes=DONNEES.classement_fige.teams.map(t=>{
+ const dep=departs[t.team]||[],arr=(arrivees[t.team]||[]).filter(m=>!t.athletes.some(a=>a.nom===m.athlete));
+ const normNom=x=>x.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+ const lignes=t.athletes.map(a=>{const parti=dep.some(n=>normNom(n)===normNom(a.nom));return `<div class="ath ${parti?"barre":""}">${a.nom} <small>(${a.sexe||""} · ${a.pays||""} · UTMB ${a.utmb||"—"} · ITRA ${a.itra||"—"})</small>${a.note?` <em style="color:#666">${a.note}</em>`:""}${parti?' <span class="tag tag-dep">départ officiel</span>':""}</div>`;}).join("");
+ const ajouts=arr.map(m=>`<div class="ath">${m.athlete} ${m.drapeau||""} <span class="tag tag-arr">arrivée officielle ${fmt(m.date)}</span></div>`).join("");
+ return `<article class="carte team"><h3>${t.team}</h3><div class="compteurs">Effectif 2026 : ${t.effectif} (${t.femmes} F / ${t.hommes} H) · départs officiels : ${dep.length} · arrivées officielles : ${arr.length}</div>${lignes}${ajouts}</article>`;
+});
+// Teams du mercato hors classement T4
+Object.keys({...departs,...arrivees}).filter(t=>!nomsTeams.has(t)).sort().forEach(t=>{
+ const dep=departs[t]||[],arr=arrivees[t]||[];
+ cartes.push(`<article class="carte team"><h3>${t}</h3><div class="compteurs">Hors classement T4 · départs officiels : ${dep.length} · arrivées officielles : ${arr.length}</div>${dep.map(n=>`<div class="ath barre">${n} <span class="tag tag-dep">départ officiel</span></div>`).join("")}${arr.map(m=>`<div class="ath">${m.athlete} ${m.drapeau||""} <span class="tag tag-arr">arrivée officielle ${fmt(m.date)}</span></div>`).join("")}</article>`);
+});
+$("#equipes").innerHTML=cartes.join("");
+// Classement figé
+$("#classement").innerHTML=[...DONNEES.classement_fige.teams].sort((a,b)=>a.rang_itra-b.rang_itra).map(t=>
+ `<tr><td>${t.rang_itra}</td><td><strong>${t.team}</strong></td><td>${t.note_itra_arrondie}</td><td>${t.rang_utmb??"—"}</td><td>${t.note_utmb_arrondie??"—"}</td><td>${t.effectif}</td></tr>`).join("");
+// Hauteur automatique quand la page est intégrée en iframe (WordPress)
+function envoyerHauteur(){if(window.parent!==window){window.parent.postMessage({type:"mercato-dplus-hauteur",hauteur:document.documentElement.scrollHeight},"*");}}
+window.addEventListener("load",envoyerHauteur);
+window.addEventListener("resize",envoyerHauteur);
+document.addEventListener("click",()=>setTimeout(envoyerHauteur,50));
+document.addEventListener("input",()=>setTimeout(envoyerHauteur,50));
+if(window.ResizeObserver){new ResizeObserver(()=>envoyerHauteur()).observe(document.body);}
+</script></body></html>
